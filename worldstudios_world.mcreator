@@ -15921,6 +15921,7 @@
     "license": "MIT License",
     "serverSideOnly": false,
     "modPicture": "worldstudios_world_title_alt.",
+    "modIcon": "worldstudios_world_2027",
     "requiredMods": [],
     "dependencies": [],
     "dependants": [],
