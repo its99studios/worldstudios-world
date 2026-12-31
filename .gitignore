@@ -1,3 +1,4 @@
+
 # Gradle
 .gradle/
 build/
@@ -32,3 +33,12 @@ desktop.ini
 
 # Logs
 *.log
+
+# MCreator local data
+.mcreator/FullBackup*.zip
+.mcreator/fullBackups/
+.mcreator/generatorGradleCache
+.mcreator/imageEditorMetadata/
+.mcreator/localHistory/
+.mcreator/modElementThumbnails/
+.mcreator/workspaceBackups/
