@@ -1,27 +1,34 @@
-# Build output
+# Gradle
+.gradle/
 build/
-run/
 
-# Logs
+# Minecraft runtime
+run/
 logs/
 crash-reports/
+screenshots/
+replay_recordings/
 
-# Gradle cache
-.gradle/
+# Java
+*.class
+hs_err_pid*
+replay_pid*
 
-# IDE files
+# IDE
 .idea/
-.vscode/
-.eclipse/
 *.iml
 
-# Operating system files
+# Operating system
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Java
-*.class
+# Temporary files
+*.tmp
+*.bak
+*~
+*.swp
+*.swo
 
-# MCreator
-.mcreator/
+# Logs
+*.log
