@@ -4,10 +4,11 @@ license="MIT License"
 
 [[mods]]
 modId="worldstudios_world"
-version="26.1.2.11.1"
+version="1.0.0-alpha.1"
 displayName="WorldStudios World"
 displayURL="https://its99studios.wordpress.com"
 bannerFile="worldstudios_world:textures/worldstudios_world_title_alt..png"
+iconFile="worldstudios_world:textures/worldstudios_world_2027.png"
 credits="Created using mod maker MCreator - https://mcreator.net/about"
 authors="WorldStudios"
 description="Adds a bunch of random stuff to minecraft java like an ender helmet and a biome full of waste."

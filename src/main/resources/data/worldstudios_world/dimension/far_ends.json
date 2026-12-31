@@ -94,17 +94,27 @@
       "legacy_random_source": true,
       "disable_mob_generation": false,
       "default_block": "worldstudios_world:darkstone",
-      "default_fluid": "minecraft:void_air",
+      "default_fluid": "worldstudios_world:groundstone",
       "spawn_target": [],
       "noise": {
         "min_y": 0,
         "height": 128
       },
       "noise_router": {
-        "temperature": 0,
-        "vegetation": 0,
+        "temperature": {
+          "type": "minecraft:noise",
+          "noise": "minecraft:nether/temperature",
+          "xz_scale": 0.25,
+          "y_scale": 0
+        },
+        "vegetation": {
+          "type": "minecraft:noise",
+          "noise": "minecraft:nether/vegetation",
+          "xz_scale": 0.25,
+          "y_scale": 0
+        },
         "continents": 0,
-        "erosion": "minecraft:end/islands",
+        "erosion": 0,
         "depth": 0,
         "ridges": 0,
         "chunk_surface_level": 0,
@@ -125,24 +135,24 @@
                     "alpha": {
                       "type": "minecraft:gradient",
                       "axis": "y",
-                      "from_coordinate": 4,
+                      "from_coordinate": -8,
                       "from_value": 0,
-                      "to_coordinate": 32,
+                      "to_coordinate": 24,
                       "to_value": 1
                     },
-                    "first": -0.234375,
+                    "first": 2.5,
                     "second": {
                       "type": "minecraft:lerp",
                       "alpha": {
                         "type": "minecraft:gradient",
                         "axis": "y",
-                        "from_coordinate": 56,
+                        "from_coordinate": 104,
                         "from_value": 1,
-                        "to_coordinate": 312,
+                        "to_coordinate": 128,
                         "to_value": 0
                       },
-                      "first": -23.4375,
-                      "second": "minecraft:end/sloped_cheese"
+                      "first": 0.9375,
+                      "second": "minecraft:nether/base_3d_noise"
                     }
                   }
                 },
@@ -157,13 +167,29 @@
       },
       "debug_functions": [
         {
-          "function": "minecraft:end/islands",
-          "label": "IS"
+          "function": {
+            "type": "minecraft:noise",
+            "noise": "minecraft:nether/temperature",
+            "xz_scale": 0.25,
+            "y_scale": 0
+          },
+          "label": "T"
+        },
+        {
+          "function": {
+            "type": "minecraft:noise",
+            "noise": "minecraft:nether/vegetation",
+            "xz_scale": 0.25,
+            "y_scale": 0
+          },
+          "label": "V"
         }
       ],
       "material_rule": {
         "type": "minecraft:sequence",
         "sequence": [
+          "minecraft:bedrock_floor",
+          "minecraft:bedrock_roof",
           {
             "type": "minecraft:condition",
             "if_true": {
@@ -343,6 +369,10 @@
                 }
               ]
             }
+          },
+          {
+            "type": "minecraft:block",
+            "result_state": "worldstudios_world:darkstone"
           }
         ]
       }

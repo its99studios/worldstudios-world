@@ -13490,6 +13490,23 @@
           "src/main/resources/data/worldstudios_world/worldgen/biome/void_world.json"
         ]
       }
+    },
+    {
+      "name": "Groundstone",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "groundstone",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/worldstudiosworld/block/GroundstoneBlock.java",
+          "src/main/resources/data/worldstudios_world/loot_table/blocks/groundstone.json",
+          "src/main/resources/assets/worldstudios_world/models/block/groundstone.json",
+          "src/main/resources/assets/worldstudios_world/blockstates/groundstone.json",
+          "src/main/resources/assets/worldstudios_world/models/item/groundstone.json",
+          "src/main/resources/assets/worldstudios_world/items/groundstone.json"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -14179,6 +14196,7 @@
       "~AcidFluid@CUSTOM:AcidFluid"
     ],
     "BLOCKS:minecraft:blocks_motion_no_leaves": [
+      "~Groundstone@CUSTOM:Groundstone",
       "~VoidtreeLog@CUSTOM:VoidtreeLog",
       "~MuddyDarkstone@CUSTOM:MuddyDarkstone",
       "~ChorusHangingSign@CUSTOM:ChorusHangingSign",
@@ -14287,6 +14305,7 @@
       "~WasteBlock@CUSTOM:WasteBlock"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~Groundstone@CUSTOM:Groundstone",
       "~MuddyDarkstone@CUSTOM:MuddyDarkstone",
       "~Darkstone@CUSTOM:Darkstone",
       "~VoidBlock@CUSTOM:VoidBlock",
@@ -14621,6 +14640,7 @@
       "~SouldustChestBoat@CUSTOM:SouldustChestBoat"
     ],
     "BLOCKS:minecraft:needs_stone_tool": [
+      "~Groundstone@CUSTOM:Groundstone",
       "~MuddyDarkstone@CUSTOM:MuddyDarkstone",
       "~Darkstone@CUSTOM:Darkstone",
       "~EndNeziumOre@CUSTOM:EndNeziumOre",
@@ -15847,7 +15867,8 @@
       "item.worldstudios_world.muddy_darkstone": "Muddy Darkstone",
       "biome.worldstudios_world.the_lounges": "The Lounges",
       "item.worldstudios_world.voidtree_log": "Voidtree Log",
-      "biome.worldstudios_world.void_world": "Void World"
+      "biome.worldstudios_world.void_world": "Void World",
+      "item.worldstudios_world.groundstone": "Groundstone"
     }
   },
   "metadata": {

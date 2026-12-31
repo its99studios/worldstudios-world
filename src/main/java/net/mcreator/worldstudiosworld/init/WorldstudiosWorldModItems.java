@@ -438,6 +438,7 @@ public class WorldstudiosWorldModItems {
 	public static final DeferredItem<Item> LITTLEMAN_SPAWN_EGG;
 	public static final DeferredItem<Item> MUDDY_DARKSTONE;
 	public static final DeferredItem<Item> VOIDTREE_LOG;
+	public static final DeferredItem<Item> GROUNDSTONE;
 	static {
 		COAL_PICKAXE = register("coal_pickaxe", CoalPickaxeItem::new);
 		ENDER_HELMET_HELMET = register("ender_helmet_helmet", EnderHelmetItem.Helmet::new);
@@ -852,6 +853,7 @@ public class WorldstudiosWorldModItems {
 		LITTLEMAN_SPAWN_EGG = register("littleman_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(WorldstudiosWorldModEntities.LITTLEMAN.get())));
 		MUDDY_DARKSTONE = block(WorldstudiosWorldModBlocks.MUDDY_DARKSTONE, new Item.Properties().rarity(Rarity.RARE));
 		VOIDTREE_LOG = block(WorldstudiosWorldModBlocks.VOIDTREE_LOG, new Item.Properties().rarity(Rarity.UNCOMMON).fireResistant());
+		GROUNDSTONE = block(WorldstudiosWorldModBlocks.GROUNDSTONE, new Item.Properties().rarity(Rarity.RARE));
 	}
 
 	// Start of user code block custom items
