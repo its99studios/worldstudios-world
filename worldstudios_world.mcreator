@@ -13510,6 +13510,30 @@
           "src/main/resources/assets/worldstudios_world/items/groundstone.json"
         ]
       }
+    },
+    {
+      "name": "NotTheEnd",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "not_the_end",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/worldstudios_world/advancement/not_the_end.json"
+        ]
+      }
+    },
+    {
+      "name": "TheLastEnd",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "the_last_end",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/worldstudios_world/advancement/the_last_end.json"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -15871,7 +15895,11 @@
       "biome.worldstudios_world.the_lounges": "The Lounges",
       "item.worldstudios_world.voidtree_log": "Voidtree Log",
       "biome.worldstudios_world.void_world": "Void World",
-      "item.worldstudios_world.groundstone": "Groundstone"
+      "item.worldstudios_world.groundstone": "Groundstone",
+      "advancements.not_the_end.descr": "Reach the Far Ends.",
+      "advancements.not_the_end.title": "Not The End",
+      "advancements.the_last_end.descr": "Visit all biomes of the Far Ends.",
+      "advancements.the_last_end.title": "The Last End"
     }
   },
   "metadata": {

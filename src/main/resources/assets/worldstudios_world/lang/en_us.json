@@ -1181,5 +1181,7 @@
   "biome.worldstudios_world.the_lounges": "The Lounges",
   "item.worldstudios_world.voidtree_log": "Voidtree Log",
   "biome.worldstudios_world.void_world": "Void World",
-  "item.worldstudios_world.groundstone": "Groundstone"
+  "item.worldstudios_world.groundstone": "Groundstone",
+  "advancements.not_the_end.descr": "Reach the Far Ends.",
+  "advancements.not_the_end.title": "Not The End"
 }

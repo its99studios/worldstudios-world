@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "worldstudios_world:darkened_portal_frame"
+    },
+    "title": {
+      "translate": "advancements.not_the_end.title"
+    },
+    "description": {
+      "translate": "advancements.not_the_end.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "not_the_end_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "worldstudios_world:far_ends"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 30
+  },
+  "parent": "minecraft:end/enter_end_gateway"
+}
