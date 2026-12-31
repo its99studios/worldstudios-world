@@ -14199,6 +14199,7 @@
       "~AcidFluid@CUSTOM:AcidFluid"
     ],
     "BLOCKS:minecraft:blocks_motion_no_leaves": [
+      "~DarkenedPortalFrame@CUSTOM:DarkenedPortalFrame",
       "~Groundstone@CUSTOM:Groundstone",
       "~VoidtreeLog@CUSTOM:VoidtreeLog",
       "~MuddyDarkstone@CUSTOM:MuddyDarkstone",
@@ -14216,7 +14217,6 @@
       "~StrippedChorusLog@CUSTOM:StrippedChorusLog",
       "~ChorusWood@CUSTOM:ChorusWood",
       "~ChorusLog@CUSTOM:ChorusLog",
-      "~DarkenedPortalFrame@CUSTOM:DarkenedPortalFrame",
       "~Darkstone@CUSTOM:Darkstone",
       "~Halfstone@CUSTOM:Halfstone",
       "~VoidBlock@CUSTOM:VoidBlock",

@@ -17,7 +17,7 @@
     "multipartModel": false,
     "states": [],
     "animations": [],
-    "itemTexture": "darkened_portal_frame",
+    "itemTexture": "darkened_portal_frame_image",
     "particleTexture": "",
     "blockSetType": "OAK",
     "leavesParticleChance": 0.0,
