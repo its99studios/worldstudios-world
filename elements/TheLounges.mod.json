@@ -76,6 +76,28 @@
     "spawnBastionRemnant": false,
     "spawnEndCity": false,
     "spawnRuinedPortal": "NONE",
-    "spawnEntries": []
+    "spawnEntries": [
+      {
+        "entity": "CUSTOM:Littleman",
+        "minGroup": 1,
+        "maxGroup": 5,
+        "weight": 70,
+        "spawnType": "monster"
+      },
+      {
+        "entity": "CUSTOM:Thief",
+        "minGroup": 1,
+        "maxGroup": 4,
+        "weight": 5,
+        "spawnType": "creature"
+      },
+      {
+        "entity": "CUSTOM:Menderman",
+        "minGroup": 2,
+        "maxGroup": 7,
+        "weight": 30,
+        "spawnType": "monster"
+      }
+    ]
   }
 }

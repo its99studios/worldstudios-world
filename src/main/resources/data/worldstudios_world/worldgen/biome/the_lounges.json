@@ -14,8 +14,37 @@
       "modifier": "overlay",
       "argument": {
         "spawns_by_category": {
-          "monster": [],
-          "creature": [],
+          "monster": [
+            {
+              "type": "worldstudios_world:littleman",
+              "weight": 70,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 5
+              }
+            },
+            {
+              "type": "worldstudios_world:menderman",
+              "weight": 30,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 7
+              }
+            }
+          ],
+          "creature": [
+            {
+              "type": "worldstudios_world:thief",
+              "weight": 5,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 4
+              }
+            }
+          ],
           "ambient": [],
           "axolotls": [],
           "underground_water_creature": [],
