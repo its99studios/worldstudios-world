@@ -4,12 +4,14 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 import org.spongepowered.asm.mixin.Mutable;
 import org.spongepowered.asm.mixin.Mixin;
 
-import net.minecraft.world.level.levelgen.SurfaceRules;
+import net.minecraft.world.level.levelgen.material.rule.MaterialRule;
 import net.minecraft.world.level.levelgen.NoiseGeneratorSettings;
+import net.minecraft.core.Holder;
 
+/** Lets the generated SurfaceRules class add material rules for its end biomes. */
 @Mixin(NoiseGeneratorSettings.class)
 public interface NoiseGeneratorSettingsAccess {
-	@Accessor("surfaceRule")
+	@Accessor("materialRule")
 	@Mutable
-	void addSurfaceRule(SurfaceRules.RuleSource ruleSource);
+	void endbiomes$setMaterialRule(Holder<MaterialRule> materialRule);
 }

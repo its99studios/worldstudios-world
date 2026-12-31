@@ -14,6 +14,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.*;
+import net.minecraft.core.Direction;
 
 import net.mcreator.worldstudiosworld.item.inventory.TrashBagInventoryCapability;
 import net.mcreator.worldstudiosworld.item.*;
@@ -435,6 +436,8 @@ public class WorldstudiosWorldModItems {
 	public static final DeferredItem<Item> CHORUS_STAFF;
 	public static final DeferredItem<Item> CORPSE_SPAWN_EGG;
 	public static final DeferredItem<Item> LITTLEMAN_SPAWN_EGG;
+	public static final DeferredItem<Item> MUDDY_DARKSTONE;
+	public static final DeferredItem<Item> VOIDTREE_LOG;
 	static {
 		COAL_PICKAXE = register("coal_pickaxe", CoalPickaxeItem::new);
 		ENDER_HELMET_HELMET = register("ender_helmet_helmet", EnderHelmetItem.Helmet::new);
@@ -847,6 +850,8 @@ public class WorldstudiosWorldModItems {
 		CHORUS_STAFF = register("chorus_staff", ChorusStaffItem::new);
 		CORPSE_SPAWN_EGG = register("corpse_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(WorldstudiosWorldModEntities.CORPSE.get())));
 		LITTLEMAN_SPAWN_EGG = register("littleman_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(WorldstudiosWorldModEntities.LITTLEMAN.get())));
+		MUDDY_DARKSTONE = block(WorldstudiosWorldModBlocks.MUDDY_DARKSTONE, new Item.Properties().rarity(Rarity.RARE));
+		VOIDTREE_LOG = block(WorldstudiosWorldModBlocks.VOIDTREE_LOG, new Item.Properties().rarity(Rarity.UNCOMMON).fireResistant());
 	}
 
 	// Start of user code block custom items
@@ -876,7 +881,7 @@ public class WorldstudiosWorldModItems {
 	}
 
 	private static DeferredItem<Item> signBlock(DeferredHolder<Block, Block> block, DeferredHolder<Block, Block> wallBlock, Item.Properties properties) {
-		return REGISTRY.registerItem(block.getId().getPath(), prop -> new SignItem(block.get(), wallBlock.get(), prop), () -> properties);
+		return REGISTRY.registerItem(block.getId().getPath(), prop -> new StandingAndWallBlockItem(block.get(), wallBlock.get(), Direction.DOWN, prop), () -> properties);
 	}
 
 	private static DeferredItem<Item> hangingSignBlock(DeferredHolder<Block, Block> block, DeferredHolder<Block, Block> wallBlock) {

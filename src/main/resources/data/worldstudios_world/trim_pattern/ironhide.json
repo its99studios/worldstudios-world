@@ -2,6 +2,5 @@
   "asset_id": "worldstudios_world:ironhide",
   "description": {
     "translate": "trim_pattern.worldstudios_world.ironhide"
-  },
-  "template_item": "worldstudios_world:iron_upgrade_smithing_template"
+  }
 }

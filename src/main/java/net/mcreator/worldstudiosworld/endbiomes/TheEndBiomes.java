@@ -11,9 +11,6 @@ import java.util.List;
  *
  */
 public final class TheEndBiomes {
-	private TheEndBiomes() {
-	}
-
 	/**
 	 * <p>Adds the biome as a main end island biome with the specified weight; note that this includes the main island
 	 * and some of the land encircling the empty space. Note that adding a biome to this region could potentially mess

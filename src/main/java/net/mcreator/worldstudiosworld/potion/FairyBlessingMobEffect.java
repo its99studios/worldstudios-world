@@ -2,12 +2,12 @@ package net.mcreator.worldstudiosworld.potion;
 
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.effect.MobEffectCategory;
-import net.minecraft.world.effect.InstantenousMobEffect;
+import net.minecraft.world.effect.InstantaneousMobEffect;
 import net.minecraft.server.level.ServerLevel;
 
 import net.mcreator.worldstudiosworld.procedures.FairyBlessingOnEffectActiveTickProcedure;
 
-public class FairyBlessingMobEffect extends InstantenousMobEffect {
+public class FairyBlessingMobEffect extends InstantaneousMobEffect {
 	public FairyBlessingMobEffect() {
 		super(MobEffectCategory.NEUTRAL, -52276);
 	}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "minecraft:lingering_potion",
+    "potion_contents": {
+      "potions": "worldstudios_world:radiated_potion"
+    }
+  },
+  "reagent": {
+    "item": "worldstudios_world:green_sand"
+  },
+  "output": {
+    "id": "minecraft:lingering_potion",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "worldstudios_world:extremely_radiated_potion"
+      }
+    }
+  }
+}

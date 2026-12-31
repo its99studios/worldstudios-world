@@ -1,0 +1,228 @@
+{
+  "values": {
+    "worldstudios_world:moldeler": {
+      "burn_odds": 10,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:andor_wood": {
+      "burn_odds": 13,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:andor_log": {
+      "burn_odds": 13,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:andor_planks": {
+      "burn_odds": 13,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:andor_leaves": {
+      "burn_odds": 75,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:andor_stairs": {
+      "burn_odds": 13,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:andor_slab": {
+      "burn_odds": 13,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:andor_fence": {
+      "burn_odds": 13,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:andor_fence_gate": {
+      "burn_odds": 13,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:andor_pressure_plate": {
+      "burn_odds": 13,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:andor_button": {
+      "burn_odds": 13,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:nacor_wood": {
+      "burn_odds": 16,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:nacor_log": {
+      "burn_odds": 16,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:nacor_planks": {
+      "burn_odds": 16,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:nacor_leaves": {
+      "burn_odds": 98,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:nacor_stairs": {
+      "burn_odds": 16,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:nacor_slab": {
+      "burn_odds": 16,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:nacor_fence": {
+      "burn_odds": 16,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:nacor_fence_gate": {
+      "burn_odds": 16,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:nacor_pressure_plate": {
+      "burn_odds": 16,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:nacor_button": {
+      "burn_odds": 16,
+      "ignite_odds": 0
+    },
+    "worldstudios_world:icey_grass": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "worldstudios_world:dark_flower": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "worldstudios_world:cuteplant": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "worldstudios_world:souldust_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:souldust_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:stripped_souldust_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:stripped_souldust_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:souldust_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:souldust_leaves": {
+      "burn_odds": 60,
+      "ignite_odds": 30
+    },
+    "worldstudios_world:souldust_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:souldust_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:souldust_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:souldust_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:dual_weed": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "worldstudios_world:girtree_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:girtree_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:stripped_girtree_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:stripped_girtree_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:girtree_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:girtree_leaves": {
+      "burn_odds": 60,
+      "ignite_odds": 30
+    },
+    "worldstudios_world:girtree_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:girtree_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:girtree_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:girtree_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:tallmoss": {
+      "burn_odds": 0,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:chorus_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:chorus_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:stripped_chorus_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:stripped_chorus_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:chorus_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:chorus_leaves": {
+      "burn_odds": 60,
+      "ignite_odds": 30
+    },
+    "worldstudios_world:chorus_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:chorus_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:chorus_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "worldstudios_world:chorus_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    }
+  }
+}

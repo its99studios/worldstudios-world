@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "worldstudios_world:chorus_stairs_recipe"
+        "recipes": "worldstudios_world:chorus_stairs_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

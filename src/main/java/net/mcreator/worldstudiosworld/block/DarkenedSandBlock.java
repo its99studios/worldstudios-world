@@ -15,16 +15,7 @@ import net.mcreator.worldstudiosworld.procedures.DarkenedSandNeighbourBlockChang
 
 import javax.annotation.Nullable;
 
-import com.mojang.serialization.MapCodec;
-
 public class DarkenedSandBlock extends FallingBlock {
-	public static final MapCodec<DarkenedSandBlock> CODEC = simpleCodec(DarkenedSandBlock::new);
-
-	@Override
-	public MapCodec<DarkenedSandBlock> codec() {
-		return CODEC;
-	}
-
 	@Override
 	public int getDustColor(BlockState blockstate, BlockGetter world, BlockPos pos) {
 		return blockstate.getMapColor(world, pos).col;

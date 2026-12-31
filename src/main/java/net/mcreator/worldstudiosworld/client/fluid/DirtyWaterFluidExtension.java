@@ -47,7 +47,7 @@ public class DirtyWaterFluidExtension {
 				Entity entity = camera.entity();
 				Level world = entity.level();
 				fogData.environmentalStart = 0f;
-				fogData.environmentalEnd = Math.min(48f, renderDistance);
+				fogData.environmentalEnd = Math.min(48f, renderDistance * 16);
 			}
 		}, WorldstudiosWorldModFluidTypes.DIRTY_WATER_TYPE);
 	}

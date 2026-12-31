@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "worldstudios_world:nezium_sword_recipe"
+        "recipes": "worldstudios_world:nezium_sword_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

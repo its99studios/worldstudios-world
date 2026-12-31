@@ -3,10 +3,12 @@
   "pools": [
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 2
       },
       "bonus_rolls": {
+        "type": "minecraft:uniform",
         "min": 0,
         "max": 4
       },
@@ -15,9 +17,9 @@
           "type": "minecraft:item",
           "name": "minecraft:diamond",
           "weight": 50,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -26,9 +28,9 @@
           "type": "minecraft:item",
           "name": "minecraft:netherite_scrap",
           "weight": 15,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -37,9 +39,9 @@
           "type": "minecraft:item",
           "name": "minecraft:netherite_ingot",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -48,9 +50,9 @@
           "type": "minecraft:item",
           "name": "minecraft:iron_ingot",
           "weight": 25,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -59,6 +61,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 5,
         "max": 7
       },
@@ -67,10 +70,11 @@
           "type": "minecraft:item",
           "name": "minecraft:ice",
           "weight": 45,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 7
               }
@@ -81,10 +85,11 @@
           "type": "minecraft:item",
           "name": "minecraft:packed_ice",
           "weight": 40,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 7
               }
@@ -95,10 +100,11 @@
           "type": "minecraft:item",
           "name": "minecraft:blue_ice",
           "weight": 15,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 7
               }

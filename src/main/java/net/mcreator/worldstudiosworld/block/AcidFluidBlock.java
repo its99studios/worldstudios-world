@@ -16,7 +16,7 @@ import net.mcreator.worldstudiosworld.init.WorldstudiosWorldModFluids;
 
 public class AcidFluidBlock extends LiquidBlock {
 	public AcidFluidBlock(BlockBehaviour.Properties properties) {
-		super(WorldstudiosWorldModFluids.ACID_FLUID.get(), properties.mapColor(MapColor.COLOR_GREEN).strength(100f).noCollision().noLootTable().liquid().pushReaction(PushReaction.DESTROY).sound(SoundType.EMPTY).replaceable());
+		super(WorldstudiosWorldModFluids.ACID_FLUID.get(), properties.mapColor(MapColor.COLOR_GREEN).strength(100f).noCollision().noLootTable().liquid().pushReaction(PushReaction.POPPED).sound(SoundType.EMPTY).replaceable());
 	}
 
 	@Override

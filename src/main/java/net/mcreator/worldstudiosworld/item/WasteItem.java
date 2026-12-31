@@ -15,6 +15,7 @@ public class WasteItem extends Item {
 
 	@Override
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
+		ItemStack usedItemstack = itemstack.copy();
 		ItemStack retval = super.finishUsingItem(itemstack, world, entity);
 		WasteProcedureProcedure.execute(entity);
 		return retval;

@@ -127,14 +127,14 @@ public class FarEndsTeleporter {
 			for (int height = -1; height < 4; height++) {
 				if (width == -1 || width == 2 || height == -1 || height == 3) {
 					mutable.setWithOffset(closestFullPosition, width * direction.getStepX(), height, width * direction.getStepZ());
-					this.level.setBlock(mutable, WorldstudiosWorldModBlocks.DARKENED_PORTAL_FRAME.get().defaultBlockState(), 3);
+					this.level.setBlockAndUpdate(mutable, WorldstudiosWorldModBlocks.DARKENED_PORTAL_FRAME.get().defaultBlockState());
 				}
 			}
 		}
 		BlockState portalBlockState = WorldstudiosWorldModBlocks.FAR_ENDS_PORTAL.get().defaultBlockState().setValue(NetherPortalBlock.AXIS, portalAxis);
 		for (int width = 0; width < 2; width++) {
-			for (int heightx = 0; heightx < 3; heightx++) {
-				mutable.setWithOffset(closestFullPosition, width * direction.getStepX(), heightx, width * direction.getStepZ());
+			for (int height = 0; height < 3; height++) {
+				mutable.setWithOffset(closestFullPosition, width * direction.getStepX(), height, width * direction.getStepZ());
 				this.level.setBlock(mutable, portalBlockState, 18);
 				this.level.getPoiManager().add(mutable, poi);
 			}

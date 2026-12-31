@@ -9,6 +9,6 @@ import net.minecraft.world.level.block.PressurePlateBlock;
 
 public class ChorusPressurePlateBlock extends PressurePlateBlock {
 	public ChorusPressurePlateBlock(BlockBehaviour.Properties properties) {
-		super(BlockSetType.OAK, properties.sound(SoundType.WOOD).strength(0.875f).noCollision().pushReaction(PushReaction.DESTROY).ignitedByLava().instrument(NoteBlockInstrument.BASS).forceSolidOn());
+		super(BlockSetType.OAK, properties.sound(SoundType.WOOD).strength(0.875f).noCollision().pushReaction(PushReaction.POPPED).ignitedByLava().instrument(NoteBlockInstrument.BASS).forceSolidOn());
 	}
 }

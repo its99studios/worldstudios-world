@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_hanging_sign_rot_3",
+  "textures": {
+    "all": "worldstudios_world:block/signs/hanging/souldust_hanging_sign",
+    "particle": "worldstudios_world:block/souldust_planks"
+  }
+}

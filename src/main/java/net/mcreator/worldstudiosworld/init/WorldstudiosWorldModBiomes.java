@@ -8,22 +8,22 @@ import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.bus.api.SubscribeEvent;
 
-import net.minecraft.world.level.levelgen.placement.CaveSurface;
-import net.minecraft.world.level.levelgen.VerticalAnchor;
-import net.minecraft.world.level.levelgen.SurfaceRules;
+import net.minecraft.world.level.levelgen.material.rule.MaterialRule;
+import net.minecraft.world.level.levelgen.material.MaterialRules;
 import net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator;
 import net.minecraft.world.level.dimension.LevelStem;
 import net.minecraft.world.level.dimension.DimensionType;
 import net.minecraft.world.level.dimension.BuiltinDimensionTypes;
-import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.biome.Climate;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.core.Registry;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.core.Holder;
+
+import net.mcreator.worldstudiosworld.WorldstudiosWorldMod;
 
 import java.util.function.Function;
 import java.util.List;
@@ -44,23 +44,35 @@ public class WorldstudiosWorldModBiomes {
 
 	@SubscribeEvent
 	public static void onServerAboutToStart(ServerAboutToStartEvent event) {
+		HolderGetter<MaterialRule> materialRules = event.getServer().registryAccess().lookupOrThrow(Registries.MATERIAL_RULE);
 		Registry<LevelStem> levelStemTypeRegistry = event.getServer().registryAccess().lookupOrThrow(Registries.LEVEL_STEM);
 		for (LevelStem levelStem : levelStemTypeRegistry.stream().toList()) {
 			Holder<DimensionType> dimensionType = levelStem.type();
 			if (dimensionType.is(BuiltinDimensionTypes.NETHER) || dimensionType.is(BuiltinDimensionTypes.OVERWORLD)) {
 				if (levelStem.generator() instanceof NoiseBasedChunkGenerator noiseGenerator) {
-					((WorldstudiosWorldModNoiseGeneratorSettings) (Object) noiseGenerator.generatorSettings().value()).setworldstudios_worldDimensionTypeReference(dimensionType);
+					if ((Object) noiseGenerator.generatorSettings().value() instanceof WorldstudiosWorldModNoiseGeneratorSettings settings) {
+						settings.setworldstudios_worldReferences(dimensionType, materialRules);
+					} else {
+						WorldstudiosWorldMod.LOGGER.error("NoiseGeneratorSettings mixin of worldstudios_world was not applied, custom biomes may not generate properly");
+					}
 				}
 			}
 		}
 	}
 
-	public static SurfaceRules.RuleSource adaptSurfaceRule(SurfaceRules.RuleSource currentRuleSource, Holder<DimensionType> dimensionType) {
-		if (dimensionType.is(BuiltinDimensionTypes.OVERWORLD))
-			return injectOverworldSurfaceRules(currentRuleSource);
-		if (dimensionType.is(BuiltinDimensionTypes.NETHER))
-			return injectNetherSurfaceRules(currentRuleSource);
-		return currentRuleSource;
+	public static MaterialRule adaptMaterialRule(MaterialRule currentRuleSource, Holder<DimensionType> dimensionType, HolderGetter<MaterialRule> materialRules) {
+		List<MaterialRule> customMaterialRules = new ArrayList<>();
+		if (dimensionType.is(BuiltinDimensionTypes.OVERWORLD)) {
+			customMaterialRules.add(MaterialRules.getRule(materialRules, ResourceKey.create(Registries.MATERIAL_RULE, Identifier.fromNamespaceAndPath("worldstudios_world", "darkened_sands_surface"))));
+			customMaterialRules.add(MaterialRules.getRule(materialRules, ResourceKey.create(Registries.MATERIAL_RULE, Identifier.fromNamespaceAndPath("worldstudios_world", "halflands_surface"))));
+		}
+		if (dimensionType.is(BuiltinDimensionTypes.NETHER)) {
+			customMaterialRules.add(MaterialRules.getRule(materialRules, ResourceKey.create(Registries.MATERIAL_RULE, Identifier.fromNamespaceAndPath("worldstudios_world", "nether_wastes_any_surface"))));
+		}
+		if (customMaterialRules.isEmpty())
+			return currentRuleSource;
+		customMaterialRules.add(currentRuleSource);
+		return MaterialRules.sequence(customMaterialRules);
 	}
 
 	public static <T> Climate.ParameterList<T> adaptPresetParameterList(Identifier idArg, Climate.ParameterList<T> originalList, Function<ResourceKey<Biome>, T> lookup) {
@@ -71,21 +83,6 @@ public class WorldstudiosWorldModBiomes {
 		if (idArg.equals(NETHER_BIOMESOURCE_PRESET_ID))
 			return WorldstudiosWorldModBiomes.modifyNetherParameterPoints(originalList, lookup);
 		return originalList;
-	}
-
-	private static SurfaceRules.RuleSource injectOverworldSurfaceRules(SurfaceRules.RuleSource currentRuleSource) {
-		List<SurfaceRules.RuleSource> customSurfaceRules = new ArrayList<>();
-		customSurfaceRules.add(preliminarySurfaceRule(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("worldstudios_world", "darkened_sands")), WorldstudiosWorldModBlocks.DARKENED_SAND.get().defaultBlockState(),
-				WorldstudiosWorldModBlocks.GIRSTONE.get().defaultBlockState(), Blocks.SAND.defaultBlockState()));
-		customSurfaceRules.add(preliminarySurfaceRule(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("worldstudios_world", "halflands")), WorldstudiosWorldModBlocks.HALFSTONE.get().defaultBlockState(),
-				Blocks.DIRT.defaultBlockState(), Blocks.GRAVEL.defaultBlockState()));
-		if (currentRuleSource instanceof SurfaceRules.SequenceRuleSource sequenceRuleSource) {
-			customSurfaceRules.addAll(sequenceRuleSource.sequence());
-			return SurfaceRules.sequence(customSurfaceRules.toArray(SurfaceRules.RuleSource[]::new));
-		} else {
-			customSurfaceRules.add(currentRuleSource);
-			return SurfaceRules.sequence(customSurfaceRules.toArray(SurfaceRules.RuleSource[]::new));
-		}
 	}
 
 	public static <T> Climate.ParameterList<T> modifyOverworldParameterPoints(Climate.ParameterList<T> originalList, Function<ResourceKey<Biome>, T> lookup) {
@@ -101,19 +98,6 @@ public class WorldstudiosWorldModBiomes {
 		return new Climate.ParameterList<>(parameters);
 	}
 
-	private static SurfaceRules.RuleSource injectNetherSurfaceRules(SurfaceRules.RuleSource currentRuleSource) {
-		List<SurfaceRules.RuleSource> customSurfaceRules = new ArrayList<>();
-		customSurfaceRules.add(anySurfaceRule(ResourceKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("worldstudios_world", "nether_wastes")), WorldstudiosWorldModBlocks.WASTE_BLOCK.get().defaultBlockState(),
-				WorldstudiosWorldModBlocks.TRASHERRACK.get().defaultBlockState(), WorldstudiosWorldModBlocks.TRASHERRACK.get().defaultBlockState()));
-		if (currentRuleSource instanceof SurfaceRules.SequenceRuleSource sequenceRuleSource) {
-			customSurfaceRules.addAll(sequenceRuleSource.sequence());
-			return SurfaceRules.sequence(customSurfaceRules.toArray(SurfaceRules.RuleSource[]::new));
-		} else {
-			customSurfaceRules.add(currentRuleSource);
-			return SurfaceRules.sequence(customSurfaceRules.toArray(SurfaceRules.RuleSource[]::new));
-		}
-	}
-
 	public static <T> Climate.ParameterList<T> modifyNetherParameterPoints(Climate.ParameterList<T> originalList, Function<ResourceKey<Biome>, T> lookup) {
 		List<Pair<Climate.ParameterPoint, T>> parameters = new ArrayList<>(originalList.values());
 		parameters.add(new Pair<>(new Climate.ParameterPoint(Climate.Parameter.span(-0.5f, 0.5f), Climate.Parameter.span(-0.5f, 1f), Climate.Parameter.span(0.3f, 1f), Climate.Parameter.span(-0.5f, 1f), Climate.Parameter.point(0.0f),
@@ -123,26 +107,7 @@ public class WorldstudiosWorldModBiomes {
 		return new Climate.ParameterList<>(parameters);
 	}
 
-	private static SurfaceRules.RuleSource preliminarySurfaceRule(ResourceKey<Biome> biomeKey, BlockState groundBlock, BlockState undergroundBlock, BlockState underwaterBlock) {
-		return SurfaceRules.ifTrue(SurfaceRules.isBiome(biomeKey),
-				SurfaceRules.ifTrue(SurfaceRules.abovePreliminarySurface(),
-						SurfaceRules.sequence(
-								SurfaceRules.ifTrue(SurfaceRules.stoneDepthCheck(0, false, 0, CaveSurface.FLOOR),
-										SurfaceRules.sequence(SurfaceRules.ifTrue(SurfaceRules.waterBlockCheck(-1, 0), SurfaceRules.state(groundBlock)), SurfaceRules.state(underwaterBlock))),
-								SurfaceRules.ifTrue(SurfaceRules.stoneDepthCheck(0, true, 0, CaveSurface.FLOOR), SurfaceRules.state(undergroundBlock)))));
-	}
-
-	private static SurfaceRules.RuleSource anySurfaceRule(ResourceKey<Biome> biomeKey, BlockState groundBlock, BlockState undergroundBlock, BlockState underwaterBlock) {
-		return SurfaceRules.ifTrue(SurfaceRules.isBiome(biomeKey),
-				SurfaceRules.ifTrue(SurfaceRules.yBlockCheck(VerticalAnchor.aboveBottom(5), 0),
-						SurfaceRules.ifTrue(SurfaceRules.not(SurfaceRules.yBlockCheck(VerticalAnchor.belowTop(5), 0)),
-								SurfaceRules.sequence(
-										SurfaceRules.ifTrue(SurfaceRules.stoneDepthCheck(0, false, 0, CaveSurface.FLOOR),
-												SurfaceRules.sequence(SurfaceRules.ifTrue(SurfaceRules.waterBlockCheck(-1, 0), SurfaceRules.state(groundBlock)), SurfaceRules.state(underwaterBlock))),
-										SurfaceRules.ifTrue(SurfaceRules.stoneDepthCheck(0, true, 0, CaveSurface.FLOOR), SurfaceRules.state(undergroundBlock))))));
-	}
-
 	public interface WorldstudiosWorldModNoiseGeneratorSettings {
-		void setworldstudios_worldDimensionTypeReference(Holder<DimensionType> dimensionType);
+		void setworldstudios_worldReferences(Holder<DimensionType> dimensionType, HolderGetter<MaterialRule> materialRules);
 	}
 }

@@ -19,16 +19,8 @@ import net.minecraft.core.BlockPos;
 import net.mcreator.worldstudiosworld.procedures.GreenSandOnTickUpdateProcedure;
 import net.mcreator.worldstudiosworld.procedures.GreenSandBlockAddedProcedure;
 
-import com.mojang.serialization.MapCodec;
-
 public class GreenSandBlock extends FallingBlock {
 	public static final BooleanProperty FALLING = BlockStateProperties.FALLING;
-	public static final MapCodec<GreenSandBlock> CODEC = simpleCodec(GreenSandBlock::new);
-
-	@Override
-	public MapCodec<GreenSandBlock> codec() {
-		return CODEC;
-	}
 
 	@Override
 	public int getDustColor(BlockState blockstate, BlockGetter world, BlockPos pos) {

@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_wall_sign",
+  "textures": {
+    "all": "worldstudios_world:block/signs/souldust_sign",
+    "particle": "worldstudios_world:block/souldust_planks"
+  }
+}

@@ -5,15 +5,13 @@
   "mixins": [
     "NoiseGeneratorSettingsMixin",
     "BiomeSourcePresetMixin",
-    "LevelStorageSourceMixin",
-    "ChorusFlowerBlockMixin",
-    "ChorusPlantBlockMixin",
     "BiomeSourceMixin",
     "TheEndBiomeSourceMixin",
     "ClimateSamplerMixin",
     "NoiseConfigMixin",
-    "ChunkNoiseSamplerMixin",
-    "NoiseGeneratorSettingsAccess"
+    "NoiseGeneratorSettingsAccess",
+    "ChorusFlowerBlockMixin",
+    "ChorusPlantBlockMixin"
   ],
   "client": [],
   "injectors": {

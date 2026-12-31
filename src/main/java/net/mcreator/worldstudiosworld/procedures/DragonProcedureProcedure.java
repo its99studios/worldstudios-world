@@ -6,7 +6,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.projectile.hurtingprojectile.DragonFireball;
 import net.minecraft.world.entity.projectile.Projectile;
-import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.Identifier;
@@ -21,7 +21,7 @@ public class DragonProcedureProcedure {
 				Entity _shootFrom = entity;
 				Level projectileLevel = _shootFrom.level();
 				if (!projectileLevel.isClientSide()) {
-					Projectile _entityToSpawn = initProjectileProperties(new DragonFireball(EntityType.DRAGON_FIREBALL, projectileLevel), entity, new Vec3(0, 0, 0));
+					Projectile _entityToSpawn = initProjectileProperties(new DragonFireball(EntityTypes.DRAGON_FIREBALL, projectileLevel), entity, new Vec3(0, 0, 0));
 					_entityToSpawn.setPos(_shootFrom.getX(), _shootFrom.getEyeY() - 0.1, _shootFrom.getZ());
 					_entityToSpawn.shoot(_shootFrom.getLookAngle().x, _shootFrom.getLookAngle().y, _shootFrom.getLookAngle().z, 1, 0);
 					projectileLevel.addFreshEntity(_entityToSpawn);

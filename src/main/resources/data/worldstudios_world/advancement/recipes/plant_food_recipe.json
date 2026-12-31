@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "worldstudios_world:plant_food_recipe"
+        "recipes": "worldstudios_world:plant_food_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

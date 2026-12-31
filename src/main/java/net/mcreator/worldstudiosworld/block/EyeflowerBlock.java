@@ -15,7 +15,7 @@ import net.mcreator.worldstudiosworld.init.WorldstudiosWorldModBlocks;
 
 public class EyeflowerBlock extends FlowerBlock {
 	public EyeflowerBlock(BlockBehaviour.Properties properties) {
-		super(MobEffects.STRENGTH, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.GRASS).strength(20f, 20f).noCollision().offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY));
+		super(MobEffects.STRENGTH, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.GRASS).strength(20f, 20f).noCollision().offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.POPPED));
 	}
 
 	@Override

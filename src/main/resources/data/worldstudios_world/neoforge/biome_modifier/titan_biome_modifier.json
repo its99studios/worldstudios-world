@@ -7,7 +7,6 @@
   "spawners": {
     "type": "worldstudios_world:titan",
     "weight": 1,
-    "minCount": 1,
-    "maxCount": 1
+    "count": 1
   }
 }

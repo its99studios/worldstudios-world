@@ -1,11 +1,7 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "endstone",
   "definition": {
-    "block": "CUSTOM:Darkstone",
-    "mixins": [
-      "ChorusFlowerBlockMixin",
-      "ChorusPlantBlockMixin"
-    ]
+    "block": "CUSTOM:Darkstone"
   }
 }

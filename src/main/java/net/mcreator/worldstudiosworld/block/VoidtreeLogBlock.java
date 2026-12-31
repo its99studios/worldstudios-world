@@ -18,7 +18,7 @@ public class VoidtreeLogBlock extends Block {
 	public static final EnumProperty<Direction.Axis> AXIS = BlockStateProperties.AXIS;
 
 	public VoidtreeLogBlock(BlockBehaviour.Properties properties) {
-		super(properties.mapColor(MapColor.NONE).sound(SoundType.SOUL_SAND).strength(5f, 20f).requiresCorrectToolForDrops().postProcess((bs, br, bp) -> bp).emissiveRendering((bs, br, bp) -> true).instrument(NoteBlockInstrument.DRAGON));
+		super(properties.mapColor(MapColor.NONE).sound(SoundType.SOUL_SAND).strength(5f, 20f).requiresCorrectToolForDrops().postProcess((bs, br, bp) -> bp).emissiveRendering(bs -> true).instrument(NoteBlockInstrument.DRAGON));
 		this.registerDefaultState(this.stateDefinition.any().setValue(AXIS, Direction.Axis.Y));
 	}
 

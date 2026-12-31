@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "worldstudios_world:chorus_chest_boat_recipe"
+        "recipes": "worldstudios_world:chorus_chest_boat_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

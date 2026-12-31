@@ -29,7 +29,7 @@ import net.mcreator.worldstudiosworld.procedures.ReboundedFireEntityCollidesInTh
 
 public class ReboundedFireBlock extends Block {
 	public ReboundedFireBlock(BlockBehaviour.Properties properties) {
-		super(properties.mapColor(MapColor.COLOR_RED).sound(SoundType.EMPTY).strength(1f, 10f).noCollision().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.mapColor(MapColor.COLOR_RED).sound(SoundType.EMPTY).strength(1f, 10f).noCollision().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false));
 	}
 
 	@Override

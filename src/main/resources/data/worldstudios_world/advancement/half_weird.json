@@ -18,17 +18,15 @@
     "half_weird_0": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "worldstudios_world:halflands"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "worldstudios_world:halflands"
             }
           }
-        ]
+        }
       }
     }
   },

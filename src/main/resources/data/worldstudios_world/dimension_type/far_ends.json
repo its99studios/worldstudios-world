@@ -17,7 +17,12 @@
     "minecraft:gameplay/bed_rule": {
       "can_set_spawn": "never",
       "can_sleep": "never",
-      "explodes": true
+      "destroy_on_use": true
+    },
+    "minecraft:gameplay/straw_bed_rule": {
+      "can_set_spawn": "never",
+      "can_sleep": "never",
+      "destroy_on_use": true
     },
     "minecraft:visual/ambient_light_color": "#0a0a0a",
     "minecraft:visual/sunrise_sunset_color": {
@@ -33,6 +38,7 @@
   "coordinate_scale": 1,
   "ambient_light": 0,
   "infiniburn": "#minecraft:infiniburn_overworld",
+  "timelines": "#minecraft:universal",
   "min_y": 0,
   "height": 256,
   "logical_height": 256,

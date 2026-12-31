@@ -22,8 +22,8 @@ public class DirtChestGUIScreen extends AbstractContainerScreen<DirtChestGUIMenu
 	private boolean menuStateUpdateActive = false;
 	private static final Identifier BACKGROUND = Identifier.parse("worldstudios_world:textures/screens/dirt_chest_gui.png");
 
-	public DirtChestGUIScreen(DirtChestGUIMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 176, 166);
+	public DirtChestGUIScreen(DirtChestGUIMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 176, 166);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

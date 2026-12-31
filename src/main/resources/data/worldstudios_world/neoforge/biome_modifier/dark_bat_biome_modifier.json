@@ -4,7 +4,10 @@
   "spawners": {
     "type": "worldstudios_world:dark_bat",
     "weight": 20,
-    "minCount": 1,
-    "maxCount": 10
+    "count": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 10
+    }
   }
 }

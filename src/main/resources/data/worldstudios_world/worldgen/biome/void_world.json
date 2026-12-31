@@ -9,26 +9,34 @@
   },
   "attributes": {
     "minecraft:visual/fog_color": -16777216,
-    "minecraft:visual/water_fog_color": 329011
-  },
-  "spawners": {
-    "monster": [
-      {
-        "type": "worldstudios_world:menderman",
-        "weight": 30,
-        "minCount": 1,
-        "maxCount": 12
+    "minecraft:visual/water_fog_color": 329011,
+    "minecraft:gameplay/natural_mob_spawns": {
+      "modifier": "overlay",
+      "argument": {
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "worldstudios_world:menderman",
+              "weight": 30,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 12
+              }
+            }
+          ],
+          "creature": [],
+          "ambient": [],
+          "axolotls": [],
+          "underground_water_creature": [],
+          "water_creature": [],
+          "water_ambient": [],
+          "misc": []
+        },
+        "spawn_costs": {}
       }
-    ],
-    "creature": [],
-    "ambient": [],
-    "axolotls": [],
-    "underground_water_creature": [],
-    "water_creature": [],
-    "water_ambient": [],
-    "misc": []
+    }
   },
-  "spawn_costs": {},
   "carvers": [],
   "features": [
     [],

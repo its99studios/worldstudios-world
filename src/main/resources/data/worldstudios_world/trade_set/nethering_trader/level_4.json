@@ -1,5 +1,5 @@
 {
-  "amount": 2.0,
+  "amount": 2,
   "random_sequence": "worldstudios_world:trade_set/nethering_trader/level_4",
   "trades": "#worldstudios_world:nethering_trader/level_4"
 }

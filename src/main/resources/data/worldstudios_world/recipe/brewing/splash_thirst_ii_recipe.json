@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "minecraft:splash_potion",
+    "potion_contents": {
+      "potions": "worldstudios_world:thirst"
+    }
+  },
+  "reagent": {
+    "item": "worldstudios_world:dried_flesh"
+  },
+  "output": {
+    "id": "minecraft:splash_potion",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "worldstudios_world:thirst_ii"
+      }
+    }
+  }
+}

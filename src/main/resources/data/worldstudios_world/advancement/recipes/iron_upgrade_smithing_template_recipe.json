@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "worldstudios_world:iron_upgrade_smithing_template_recipe"
+        "recipes": "worldstudios_world:iron_upgrade_smithing_template_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

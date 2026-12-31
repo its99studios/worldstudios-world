@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "worldstudios_world:balanced_cheap_point_recipe"
+        "recipes": "worldstudios_world:balanced_cheap_point_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

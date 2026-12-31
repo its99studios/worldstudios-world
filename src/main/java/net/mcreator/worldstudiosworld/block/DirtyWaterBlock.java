@@ -16,7 +16,7 @@ import net.mcreator.worldstudiosworld.init.WorldstudiosWorldModFluids;
 
 public class DirtyWaterBlock extends LiquidBlock {
 	public DirtyWaterBlock(BlockBehaviour.Properties properties) {
-		super(WorldstudiosWorldModFluids.DIRTY_WATER.get(), properties.mapColor(MapColor.COLOR_CYAN).strength(100f).noCollision().noLootTable().liquid().pushReaction(PushReaction.DESTROY).sound(SoundType.EMPTY).replaceable());
+		super(WorldstudiosWorldModFluids.DIRTY_WATER.get(), properties.mapColor(MapColor.COLOR_CYAN).strength(100f).noCollision().noLootTable().liquid().pushReaction(PushReaction.POPPED).sound(SoundType.EMPTY).replaceable());
 	}
 
 	@Override

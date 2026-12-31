@@ -1,7 +1,19 @@
 {
   "variants": {
-    "": {
-      "model": "worldstudios_world:block/chorus_sign"
+    "facing=north": {
+      "model": "worldstudios_world:block/chorus_wall_sign",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "worldstudios_world:block/chorus_wall_sign",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "worldstudios_world:block/chorus_wall_sign"
+    },
+    "facing=west": {
+      "model": "worldstudios_world:block/chorus_wall_sign",
+      "y": 90
     }
   }
 }

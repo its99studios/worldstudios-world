@@ -1,6 +1,5 @@
 package net.mcreator.worldstudiosworld.endbiomes;
 
-import net.minecraft.world.level.levelgen.synth.ImprovedNoise;
 import net.minecraft.world.level.biome.Climate;
 import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.biome.Biome;
@@ -27,6 +26,7 @@ public final class TheEndBiomeData {
 	private static final Map<ResourceKey<Biome>, WeightedPicker<ResourceKey<Biome>>> END_BIOMES_MAP = new IdentityHashMap<>();
 	private static final Map<ResourceKey<Biome>, WeightedPicker<ResourceKey<Biome>>> END_MIDLANDS_MAP = new IdentityHashMap<>();
 	private static final Map<ResourceKey<Biome>, WeightedPicker<ResourceKey<Biome>>> END_BARRENS_MAP = new IdentityHashMap<>();
+	// Biomes registered through TheEndBiomes, in the format shared with other mods (see EndBiomesInterop)
 	public static List<List<Object>> endBiomes = new ArrayList<>();
 	public static List<List<Object>> midlandsBiomes = new ArrayList<>();
 	public static List<List<Object>> barrensBiomes = new ArrayList<>();
@@ -38,57 +38,64 @@ public final class TheEndBiomeData {
 		END_BARRENS_MAP.computeIfAbsent(Biomes.END_HIGHLANDS, key -> new WeightedPicker<>()).add(Biomes.END_BARRENS, 1.0);
 	}
 
-	private TheEndBiomeData() {
-	}
-
 	public static void addEndBiomeReplacement(ResourceKey<Biome> replaced, ResourceKey<Biome> variant, double weight) {
-		Preconditions.checkNotNull(replaced, "replaced entry is null");
-		Preconditions.checkNotNull(variant, "variant entry is null");
-		Preconditions.checkArgument(weight > 0.0, "Weight is less than or equal to 0.0 (got %s)", weight);
-		END_BIOMES_MAP.computeIfAbsent(replaced, key -> new WeightedPicker<>()).add(variant, weight);
+		addReplacement(END_BIOMES_MAP, replaced, variant, weight, "replaced");
 		ADDED_BIOMES.add(variant);
 	}
 
 	public static void addEndMidlandsReplacement(ResourceKey<Biome> highlands, ResourceKey<Biome> midlands, double weight) {
-		Preconditions.checkNotNull(highlands, "highlands entry is null");
-		Preconditions.checkNotNull(midlands, "midlands entry is null");
-		Preconditions.checkArgument(weight > 0.0, "Weight is less than or equal to 0.0 (got %s)", weight);
-		END_MIDLANDS_MAP.computeIfAbsent(highlands, key -> new WeightedPicker<>()).add(midlands, weight);
+		addReplacement(END_MIDLANDS_MAP, highlands, midlands, weight, "highlands");
 		ADDED_BIOMES.add(midlands);
 	}
 
 	public static void addEndBarrensReplacement(ResourceKey<Biome> highlands, ResourceKey<Biome> barrens, double weight) {
-		Preconditions.checkNotNull(highlands, "highlands entry is null");
-		Preconditions.checkNotNull(barrens, "midlands entry is null");
-		Preconditions.checkArgument(weight > 0.0, "Weight is less than or equal to 0.0 (got %s)", weight);
-		END_BARRENS_MAP.computeIfAbsent(highlands, key -> new WeightedPicker<>()).add(barrens, weight);
+		addReplacement(END_BARRENS_MAP, highlands, barrens, weight, "highlands");
 		ADDED_BIOMES.add(barrens);
+	}
+
+	private static void addReplacement(Map<ResourceKey<Biome>, WeightedPicker<ResourceKey<Biome>>> map, ResourceKey<Biome> parent, ResourceKey<Biome> biome, double weight, String parentName) {
+		Preconditions.checkNotNull(parent, "%s entry is null", parentName);
+		Preconditions.checkNotNull(biome, "variant entry is null");
+		Preconditions.checkArgument(weight > 0.0, "Weight is less than or equal to 0.0 (got %s)", weight);
+		map.computeIfAbsent(parent, key -> new WeightedPicker<>()).add(biome, weight);
 	}
 
 	public static Overrides createOverrides(HolderGetter<Biome> biomeRegistry) {
 		return new Overrides(biomeRegistry);
 	}
 
+	private static Map<ResourceKey<Biome>, WeightedPicker<ResourceKey<Biome>>> copyOf(Map<ResourceKey<Biome>, WeightedPicker<ResourceKey<Biome>>> map) {
+		Map<ResourceKey<Biome>, WeightedPicker<ResourceKey<Biome>>> copy = new IdentityHashMap<>();
+		map.forEach((key, picker) -> copy.put(key, picker.copy()));
+		return copy;
+	}
+
 	/**
-	 * An instance of this class is attached to each {@link TheEndBiomeSource}.
+	 * An instance of this class is attached to each {@link TheEndBiomeSource}. Other mods use the public members marked
+	 * below through {@link EndBiomesInterop}.
 	 */
 	public static class Overrides {
+		// Shared with other mods: biomes this instance adds to the possible biomes
 		public final Set<Holder<Biome>> customBiomes;
-		HolderGetter<Biome> biomeRegistryInstance;
+		// Shared with other mods: copies of the biomes registered through this mod's TheEndBiomes
+		public final List<List<Object>> endBiomesCopy;
+		public final List<List<Object>> midlandsBiomesCopy;
+		public final List<List<Object>> barrensBiomesCopy;
 		// Vanilla entries to compare against
 		public final Holder<Biome> endMidlands;
 		public final Holder<Biome> endBarrens;
 		public final Holder<Biome> endHighlands;
-		// Maps where the keys have been resolved to actual entries
-		public @Nullable Map<Holder<Biome>, WeightedPicker<Holder<Biome>>> endBiomesMap;
-		public @Nullable Map<Holder<Biome>, WeightedPicker<Holder<Biome>>> endMidlandsMap;
-		public @Nullable Map<Holder<Biome>, WeightedPicker<Holder<Biome>>> endBarrensMap;
-		// cache for our own sampler (used for random biome replacement selection)
-		private final Map<Climate.Sampler, ImprovedNoise> samplers = new WeakHashMap<>();
-		// Object lists used for mod compatibility
-		public List<List<Object>> endBiomesCopy = new ArrayList<>();
-		public List<List<Object>> midlandsBiomesCopy = new ArrayList<>();
-		public List<List<Object>> barrensBiomesCopy = new ArrayList<>();
+		// Maps where the keys have been resolved to actual entries, built by initBiomes()
+		public volatile @Nullable Map<Holder<Biome>, WeightedPicker<Holder<Biome>>> endBiomesMap;
+		public volatile @Nullable Map<Holder<Biome>, WeightedPicker<Holder<Biome>>> endMidlandsMap;
+		public volatile @Nullable Map<Holder<Biome>, WeightedPicker<Holder<Biome>>> endBarrensMap;
+		private final HolderGetter<Biome> biomeRegistryInstance;
+		// This instance's own copy of the replacement maps, taken when they are first needed. Biomes of other mods are merged
+		// into these rather than into the static maps, so they are never counted twice (by several mods merging, or by
+		// re-opening a world).
+		private @Nullable Map<ResourceKey<Biome>, WeightedPicker<ResourceKey<Biome>>> endBiomeReplacements;
+		private @Nullable Map<ResourceKey<Biome>, WeightedPicker<ResourceKey<Biome>>> midlandsReplacements;
+		private @Nullable Map<ResourceKey<Biome>, WeightedPicker<ResourceKey<Biome>>> barrensReplacements;
 
 		public Overrides(HolderGetter<Biome> biomeRegistry) {
 			this.customBiomes = ADDED_BIOMES.stream().map(biomeRegistry::getOrThrow).collect(Collectors.toSet());
@@ -101,23 +108,36 @@ public final class TheEndBiomeData {
 			this.biomeRegistryInstance = biomeRegistry;
 		}
 
+		/** Shared with other mods: adds the biomes another mod registered. */
+		@SuppressWarnings("unchecked")
 		public void addExternalModBiomes(List<List<Object>> biomes, String type) {
-			if (type.equals("end")) {
-				for (List<Object> biome : biomes)
-					addEndBiomeReplacement((ResourceKey<Biome>) biome.get(0), (ResourceKey<Biome>) biome.get(1), (double) biome.get(2));
-			} else if (type.equals("midlands")) {
-				for (List<Object> biome : biomes)
-					addEndMidlandsReplacement((ResourceKey<Biome>) biome.get(0), (ResourceKey<Biome>) biome.get(1), (double) biome.get(2));
-			} else if (type.equals("barrens")) {
-				for (List<Object> biome : biomes)
-					addEndBarrensReplacement((ResourceKey<Biome>) biome.get(0), (ResourceKey<Biome>) biome.get(1), (double) biome.get(2));
-			}
+			copyReplacements();
+			Map<ResourceKey<Biome>, WeightedPicker<ResourceKey<Biome>>> replacements = switch (type) {
+				case "end" -> endBiomeReplacements;
+				case "midlands" -> midlandsReplacements;
+				case "barrens" -> barrensReplacements;
+				default -> null;
+			};
+			if (replacements == null)
+				return;
+			for (List<Object> biome : biomes)
+				addReplacement(replacements, (ResourceKey<Biome>) biome.get(0), (ResourceKey<Biome>) biome.get(1), (double) biome.get(2), "parent");
 		}
 
+		/** Shared with other mods: builds the pickers, must be called once before {@link #pick}. */
 		public void initBiomes() {
-			this.endBiomesMap = resolveOverrides(biomeRegistryInstance, END_BIOMES_MAP, Biomes.THE_END);
-			this.endMidlandsMap = resolveOverrides(biomeRegistryInstance, END_MIDLANDS_MAP, Biomes.END_MIDLANDS);
-			this.endBarrensMap = resolveOverrides(biomeRegistryInstance, END_BARRENS_MAP, Biomes.END_BARRENS);
+			copyReplacements();
+			this.endBiomesMap = resolveOverrides(biomeRegistryInstance, endBiomeReplacements, Biomes.THE_END);
+			this.endMidlandsMap = resolveOverrides(biomeRegistryInstance, midlandsReplacements, Biomes.END_MIDLANDS);
+			this.endBarrensMap = resolveOverrides(biomeRegistryInstance, barrensReplacements, Biomes.END_BARRENS);
+		}
+
+		private void copyReplacements() {
+			if (endBiomeReplacements == null) {
+				endBiomeReplacements = copyOf(END_BIOMES_MAP);
+				midlandsReplacements = copyOf(END_MIDLANDS_MAP);
+				barrensReplacements = copyOf(END_BARRENS_MAP);
+			}
 		}
 
 		// Resolves all RegistryKey instances to RegistryEntries
@@ -133,6 +153,7 @@ public final class TheEndBiomeData {
 			return result.isEmpty() ? null : result;
 		}
 
+		/** Shared with other mods: picks the biome to generate instead of {@code vanillaBiome}. */
 		public Holder<Biome> pick(int x, int y, int z, Climate.Sampler noise, Holder<Biome> vanillaBiome) {
 			boolean isMidlands = vanillaBiome.is(endMidlands::is);
 			if (isMidlands || vanillaBiome.is(endBarrens::is)) {
@@ -140,13 +161,12 @@ public final class TheEndBiomeData {
 				Holder<Biome> highlandsReplacement = pick(endHighlands, endHighlands, endBiomesMap, x, z, noise);
 				Map<Holder<Biome>, WeightedPicker<Holder<Biome>>> map = isMidlands ? endMidlandsMap : endBarrensMap;
 				return pick(highlandsReplacement, vanillaBiome, map, x, z, noise);
-			} else {
-				assert END_BIOMES_MAP.containsKey(vanillaBiome.unwrapKey().orElseThrow());
-				return pick(vanillaBiome, vanillaBiome, endBiomesMap, x, z, noise);
 			}
+			// vanillaBiome may already have been replaced by another mod's injector, it is then simply kept
+			return pick(vanillaBiome, vanillaBiome, endBiomesMap, x, z, noise);
 		}
 
-		private <T extends Holder<Biome>> T pick(T key, T defaultValue, Map<T, WeightedPicker<T>> pickers, int x, int z, Climate.Sampler noise) {
+		private <T extends Holder<Biome>> T pick(T key, T defaultValue, @Nullable Map<T, WeightedPicker<T>> pickers, int x, int z, Climate.Sampler noise) {
 			if (pickers == null)
 				return defaultValue;
 			WeightedPicker<T> picker = pickers.get(key);

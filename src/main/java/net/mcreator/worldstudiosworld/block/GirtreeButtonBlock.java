@@ -8,6 +8,6 @@ import net.minecraft.world.level.block.ButtonBlock;
 
 public class GirtreeButtonBlock extends ButtonBlock {
 	public GirtreeButtonBlock(BlockBehaviour.Properties properties) {
-		super(BlockSetType.OAK, 30, properties.sound(SoundType.WOOD).strength(0.75f).noCollision().pushReaction(PushReaction.DESTROY));
+		super(BlockSetType.OAK, 30, properties.sound(SoundType.WOOD).strength(0.75f).noCollision().pushReaction(PushReaction.POPPED));
 	}
 }

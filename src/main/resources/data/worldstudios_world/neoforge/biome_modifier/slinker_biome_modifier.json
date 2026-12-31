@@ -4,7 +4,10 @@
   "spawners": {
     "type": "worldstudios_world:slinker",
     "weight": 10,
-    "minCount": 3,
-    "maxCount": 12
+    "count": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 12
+    }
   }
 }

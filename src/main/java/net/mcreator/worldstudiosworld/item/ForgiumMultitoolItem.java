@@ -5,7 +5,9 @@ import net.neoforged.neoforge.common.ItemAbilities;
 
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
+import net.minecraft.world.item.component.BlockTransformers;
 import net.minecraft.world.item.ToolMaterial;
 import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.ItemStack;
@@ -15,13 +17,19 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.EquipmentSlotGroup;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.tags.TagKey;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.core.component.BlockTransformer;
+import net.minecraft.core.Registry;
 import net.minecraft.core.BlockPos;
 
 import net.mcreator.worldstudiosworld.procedures.FogiumMultitoolProcedureProcedure;
+
+import java.util.List;
 
 public class ForgiumMultitoolItem extends Item {
 	private static final ToolMaterial TOOL_MATERIAL = new ToolMaterial(BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 5052, 16f, 0, 26, TagKey.create(Registries.ITEM, Identifier.parse("worldstudios_world:forgium_multitool_repair_items")));
@@ -40,12 +48,24 @@ public class ForgiumMultitoolItem extends Item {
 
 	@Override
 	public boolean canPerformAction(ItemInstance stack, ItemAbility toolAction) {
-		return ItemAbilities.DEFAULT_AXE_ACTIONS.contains(toolAction) || ItemAbilities.DEFAULT_HOE_ACTIONS.contains(toolAction) || ItemAbilities.DEFAULT_SHOVEL_ACTIONS.contains(toolAction) || toolAction == ItemAbilities.SWORD_SWEEP;
+		return toolAction == ItemAbilities.SHOVEL_DOUSE || toolAction == ItemAbilities.SWORD_SWEEP;
 	}
 
 	@Override
 	public float getDestroySpeed(ItemStack itemstack, BlockState blockstate) {
 		return 16f;
+	}
+
+	@Override
+	public InteractionResult useOn(UseOnContext context) {
+		Registry<BlockTransformer> transformers = context.getLevel().registryAccess().lookupOrThrow(Registries.BLOCK_TRANSFORMER);
+		InteractionResult result = InteractionResult.PASS;
+		for (ResourceKey<BlockTransformer> transformer : List.of(BlockTransformers.AXE, BlockTransformers.HOE, BlockTransformers.SHOVEL)) {
+			result = transformers.getOrThrow(transformer).value().transformBlock(context);
+			if (result != InteractionResult.PASS)
+				break;
+		}
+		return result;
 	}
 
 	@Override

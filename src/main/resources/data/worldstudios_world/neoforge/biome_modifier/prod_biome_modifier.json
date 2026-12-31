@@ -8,7 +8,6 @@
   "spawners": {
     "type": "worldstudios_world:prod",
     "weight": 20,
-    "minCount": 4,
-    "maxCount": 4
+    "count": 4
   }
 }

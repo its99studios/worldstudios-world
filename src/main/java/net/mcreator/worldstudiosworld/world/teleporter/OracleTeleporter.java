@@ -127,14 +127,14 @@ public class OracleTeleporter {
 			for (int height = -1; height < 4; height++) {
 				if (width == -1 || width == 2 || height == -1 || height == 3) {
 					mutable.setWithOffset(closestFullPosition, width * direction.getStepX(), height, width * direction.getStepZ());
-					this.level.setBlock(mutable, Blocks.END_STONE.defaultBlockState(), 3);
+					this.level.setBlockAndUpdate(mutable, Blocks.END_STONE.defaultBlockState());
 				}
 			}
 		}
 		BlockState portalBlockState = WorldstudiosWorldModBlocks.ORACLE_PORTAL.get().defaultBlockState().setValue(NetherPortalBlock.AXIS, portalAxis);
 		for (int width = 0; width < 2; width++) {
-			for (int heightx = 0; heightx < 3; heightx++) {
-				mutable.setWithOffset(closestFullPosition, width * direction.getStepX(), heightx, width * direction.getStepZ());
+			for (int height = 0; height < 3; height++) {
+				mutable.setWithOffset(closestFullPosition, width * direction.getStepX(), height, width * direction.getStepZ());
 				this.level.setBlock(mutable, portalBlockState, 18);
 				this.level.getPoiManager().add(mutable, poi);
 			}

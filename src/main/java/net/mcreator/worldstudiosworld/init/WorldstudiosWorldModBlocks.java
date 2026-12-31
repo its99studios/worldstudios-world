@@ -6,15 +6,12 @@ package net.mcreator.worldstudiosworld.init;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.event.BlockEntityTypeAddBlocksEvent;
-import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.api.distmarker.Dist;
 
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.entity.BlockEntityTypes;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.client.renderer.Sheets;
 
 import net.mcreator.worldstudiosworld.block.*;
 import net.mcreator.worldstudiosworld.WorldstudiosWorldMod;
@@ -157,6 +154,8 @@ public class WorldstudiosWorldModBlocks {
 	public static final DeferredBlock<Block> CHORUS_WALL_SIGN;
 	public static final DeferredBlock<Block> CHORUS_HANGING_SIGN;
 	public static final DeferredBlock<Block> CHORUS_WALL_HANGING_SIGN;
+	public static final DeferredBlock<Block> MUDDY_DARKSTONE;
+	public static final DeferredBlock<Block> VOIDTREE_LOG;
 	static {
 		ACID_FLUID = register("acid_fluid", AcidFluidBlock::new);
 		WASTE_BLOCK = register("waste_block", WasteBlockBlock::new);
@@ -291,6 +290,8 @@ public class WorldstudiosWorldModBlocks {
 		CHORUS_WALL_SIGN = register("chorus_wall_sign", ChorusWallSignBlock::new);
 		CHORUS_HANGING_SIGN = register("chorus_hanging_sign", ChorusHangingSignBlock::new);
 		CHORUS_WALL_HANGING_SIGN = register("chorus_wall_hanging_sign", ChorusWallHangingSignBlock::new);
+		MUDDY_DARKSTONE = register("muddy_darkstone", MuddyDarkstoneBlock::new);
+		VOIDTREE_LOG = register("voidtree_log", VoidtreeLogBlock::new);
 	}
 
 	// Start of user code block custom blocks
@@ -299,26 +300,13 @@ public class WorldstudiosWorldModBlocks {
 		return REGISTRY.registerBlock(name, supplier);
 	}
 
-	@EventBusSubscriber(Dist.CLIENT)
-	public static class BlocksClientSideHandler {
-		@SubscribeEvent
-		public static void clientSetup(FMLClientSetupEvent event) {
-			Sheets.addWoodType(WorldstudiosWorldModWoodTypes.SOULDUST_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(WorldstudiosWorldModWoodTypes.SOULDUST_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(WorldstudiosWorldModWoodTypes.GIRTREE_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(WorldstudiosWorldModWoodTypes.GIRTREE_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(WorldstudiosWorldModWoodTypes.CHORUS_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(WorldstudiosWorldModWoodTypes.CHORUS_HANGING_SIGN_WOOD_TYPE);
-		}
-	}
-
 	@SubscribeEvent
 	public static void registerSigns(BlockEntityTypeAddBlocksEvent event) {
-		event.modify(BlockEntityType.SIGN, SOULDUST_SIGN.get(), SOULDUST_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, SOULDUST_HANGING_SIGN.get(), SOULDUST_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.SIGN, GIRTREE_SIGN.get(), GIRTREE_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, GIRTREE_HANGING_SIGN.get(), GIRTREE_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.SIGN, CHORUS_SIGN.get(), CHORUS_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, CHORUS_HANGING_SIGN.get(), CHORUS_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, SOULDUST_SIGN.get(), SOULDUST_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, SOULDUST_HANGING_SIGN.get(), SOULDUST_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, GIRTREE_SIGN.get(), GIRTREE_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, GIRTREE_HANGING_SIGN.get(), GIRTREE_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, CHORUS_SIGN.get(), CHORUS_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, CHORUS_HANGING_SIGN.get(), CHORUS_WALL_HANGING_SIGN.get());
 	}
 }

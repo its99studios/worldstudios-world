@@ -3,25 +3,21 @@
   "random_sequence": "worldstudios_world:blocks/girtree_door",
   "pools": [
     {
-      "rolls": 1.0,
-      "conditions": [
-        {
-          "condition": "minecraft:survives_explosion"
-        }
-      ],
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
       "entries": [
         {
           "type": "minecraft:item",
           "name": "worldstudios_world:girtree_door",
-          "conditions": [
-            {
-              "block": "worldstudios_world:girtree_door",
-              "condition": "minecraft:block_state_property",
-              "properties": {
-                "half": "lower"
-              }
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "worldstudios_world:girtree_door",
+            "state": {
+              "half": "lower"
             }
-          ]
+          }
         }
       ]
     }

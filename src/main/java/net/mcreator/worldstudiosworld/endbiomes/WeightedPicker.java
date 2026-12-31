@@ -1,6 +1,6 @@
 package net.mcreator.worldstudiosworld.endbiomes;
 
-import net.minecraft.world.level.levelgen.synth.ImprovedNoise;
+import net.minecraft.world.level.levelgen.synth.PerlinNoise;
 import net.minecraft.util.Mth;
 
 import java.util.function.Function;
@@ -35,9 +35,16 @@ public final class WeightedPicker<T> {
 		return entries.size();
 	}
 
-	public T pickFromNoise(ImprovedNoise sampler, double x, double y, double z) {
-		double target = Mth.clamp(Math.abs(sampler.noise(x, y, z)), 0, 1) * getCurrentWeightTotal();
+	public T pickFromNoise(PerlinNoise sampler, double x, double y, double z) {
+		double target = Mth.clamp(Math.abs(sampler.get(x, y, z)), 0, 1) * getCurrentWeightTotal();
 		return search(target).entry();
+	}
+
+	/**
+	 * Returns an independent copy that entries can be added to without affecting this picker.
+	 */
+	WeightedPicker<T> copy() {
+		return new WeightedPicker<>(currentTotal, new ArrayList<>(entries));
 	}
 
 	/**

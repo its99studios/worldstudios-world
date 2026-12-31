@@ -1,5 +1,5 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "endbiome",
   "definition": {
     "biome": "Voidlands",
@@ -8,14 +8,6 @@
     "midlands": "Voidlands",
     "barrens": "Voidlands",
     "midlandsWeight": 2.0,
-    "barrensWeight": 1.0,
-    "mixins": [
-      "BiomeSourceMixin",
-      "TheEndBiomeSourceMixin",
-      "ClimateSamplerMixin",
-      "NoiseConfigMixin",
-      "ChunkNoiseSamplerMixin",
-      "NoiseGeneratorSettingsAccess"
-    ]
+    "barrensWeight": 1.0
   }
 }

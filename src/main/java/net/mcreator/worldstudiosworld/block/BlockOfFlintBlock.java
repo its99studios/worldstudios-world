@@ -8,16 +8,7 @@ import net.minecraft.world.level.block.FallingBlock;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.core.BlockPos;
 
-import com.mojang.serialization.MapCodec;
-
 public class BlockOfFlintBlock extends FallingBlock {
-	public static final MapCodec<BlockOfFlintBlock> CODEC = simpleCodec(BlockOfFlintBlock::new);
-
-	@Override
-	public MapCodec<BlockOfFlintBlock> codec() {
-		return CODEC;
-	}
-
 	@Override
 	public int getDustColor(BlockState blockstate, BlockGetter world, BlockPos pos) {
 		return blockstate.getMapColor(world, pos).col;

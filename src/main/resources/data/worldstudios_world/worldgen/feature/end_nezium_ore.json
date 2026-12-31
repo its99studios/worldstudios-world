@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:ore",
+  "size": 7,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "worldstudios_world:voided_end_stone"
+      },
+      "state": "worldstudios_world:end_nezium_ore"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:end_stone"
+      },
+      "state": "worldstudios_world:end_nezium_ore"
+    }
+  ]
+}

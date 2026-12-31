@@ -26,11 +26,12 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
 import net.mcreator.worldstudiosworld.world.inventory.DirtChestGUIMenu;
+import net.mcreator.worldstudiosworld.init.WorldstudiosWorldModMenus;
 import net.mcreator.worldstudiosworld.block.entity.DirtChestBlockEntity;
 
 import io.netty.buffer.Unpooled;
 
-public class DirtChestBlock extends Block implements EntityBlock {
+public class DirtChestBlock extends Block implements EntityBlock, WorldstudiosWorldModMenus.BoundBlock {
 	public DirtChestBlock(BlockBehaviour.Properties properties) {
 		super(properties.sound(SoundType.GRAVEL).strength(1f, 10f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 	}
@@ -73,6 +74,11 @@ public class DirtChestBlock extends Block implements EntityBlock {
 	public MenuProvider getMenuProvider(BlockState state, Level worldIn, BlockPos pos) {
 		BlockEntity tileEntity = worldIn.getBlockEntity(pos);
 		return tileEntity instanceof MenuProvider menuProvider ? menuProvider : null;
+	}
+
+	@Override
+	public Class<? extends AbstractContainerMenu> getBoundMenuClass() {
+		return DirtChestGUIMenu.class;
 	}
 
 	@Override

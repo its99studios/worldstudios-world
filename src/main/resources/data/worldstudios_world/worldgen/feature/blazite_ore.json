@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:ore",
+  "size": 4,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "tag_match",
+        "tag": "stone_ore_replaceables"
+      },
+      "state": "worldstudios_world:blazite_ore"
+    }
+  ]
+}

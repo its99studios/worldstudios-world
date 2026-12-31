@@ -9,7 +9,7 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.monster.Monster;
-import net.minecraft.world.entity.monster.EnderMan;
+import net.minecraft.world.entity.monster.Enderman;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
@@ -26,7 +26,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 
 import net.mcreator.worldstudiosworld.init.WorldstudiosWorldModEntities;
 
-public class MendermanEntity extends EnderMan {
+public class MendermanEntity extends Enderman {
 	public MendermanEntity(EntityType<MendermanEntity> type, Level world) {
 		super(type, world);
 		xpReward = 20;

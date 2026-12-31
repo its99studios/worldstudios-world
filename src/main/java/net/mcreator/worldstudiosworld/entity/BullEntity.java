@@ -52,7 +52,7 @@ public class BullEntity extends Monster {
 		});
 		this.goalSelector.addGoal(2, new RandomStrollGoal(this, 1));
 		this.targetSelector.addGoal(3, new HurtByTargetGoal(this));
-		this.goalSelector.addGoal(4, new TemptGoal(this, 1, (Ingredient.of(Items.RED_BANNER)), false));
+		this.goalSelector.addGoal(4, new TemptGoal(this, 1, (Ingredient.of(Items.BANNER.red())), false));
 		this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
 		this.goalSelector.addGoal(6, new FloatGoal(this));
 	}

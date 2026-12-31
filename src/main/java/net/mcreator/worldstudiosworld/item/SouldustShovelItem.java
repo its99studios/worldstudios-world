@@ -1,7 +1,6 @@
 package net.mcreator.worldstudiosworld.item;
 
 import net.minecraft.world.item.ToolMaterial;
-import net.minecraft.world.item.ShovelItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.entity.LivingEntity;
@@ -13,11 +12,11 @@ import net.minecraft.core.registries.Registries;
 
 import net.mcreator.worldstudiosworld.procedures.DragonProcedureProcedure;
 
-public class SouldustShovelItem extends ShovelItem {
+public class SouldustShovelItem extends Item {
 	private static final ToolMaterial TOOL_MATERIAL = new ToolMaterial(BlockTags.INCORRECT_FOR_STONE_TOOL, 167, 5f, 0, 11, TagKey.create(Registries.ITEM, Identifier.parse("worldstudios_world:souldust_shovel_repair_items")));
 
 	public SouldustShovelItem(Item.Properties properties) {
-		super(TOOL_MATERIAL, 2f, -3f, properties);
+		super(properties.shovel(TOOL_MATERIAL, 2f, -3f));
 	}
 
 	@Override

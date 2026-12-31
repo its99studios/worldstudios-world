@@ -8,35 +8,46 @@
     "water_color": 4159204
   },
   "attributes": {
-    "minecraft:visual/ambient_particles": [
-      {
-        "particle": {
-          "type": "worldstudios_world:radiation_particles"
-        },
-        "probability": 0.005
-      }
-    ],
+    "minecraft:visual/ambient_particles": {
+      "modifier": "append",
+      "argument": [
+        {
+          "particle": {
+            "type": "worldstudios_world:radiation_particles"
+          },
+          "probability": 0.005
+        }
+      ]
+    },
     "minecraft:visual/sky_color": -16724992,
-    "minecraft:visual/water_fog_color": 329011
-  },
-  "spawners": {
-    "monster": [],
-    "creature": [],
-    "ambient": [
-      {
-        "type": "worldstudios_world:radiant_zombie",
-        "weight": 60,
-        "minCount": 1,
-        "maxCount": 6
+    "minecraft:visual/water_fog_color": 329011,
+    "minecraft:gameplay/natural_mob_spawns": {
+      "modifier": "overlay",
+      "argument": {
+        "spawns_by_category": {
+          "monster": [],
+          "creature": [],
+          "ambient": [
+            {
+              "type": "worldstudios_world:radiant_zombie",
+              "weight": 60,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 6
+              }
+            }
+          ],
+          "axolotls": [],
+          "underground_water_creature": [],
+          "water_creature": [],
+          "water_ambient": [],
+          "misc": []
+        },
+        "spawn_costs": {}
       }
-    ],
-    "axolotls": [],
-    "underground_water_creature": [],
-    "water_creature": [],
-    "water_ambient": [],
-    "misc": []
+    }
   },
-  "spawn_costs": {},
   "carvers": [
     "minecraft:cave",
     "minecraft:cave_extra_underground",

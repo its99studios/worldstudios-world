@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "worldstudios_world:wopper_hoe_recipe"
+        "recipes": "worldstudios_world:wopper_hoe_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

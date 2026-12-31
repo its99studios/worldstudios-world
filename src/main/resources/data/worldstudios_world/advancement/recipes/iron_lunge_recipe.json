@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "worldstudios_world:iron_lunge_recipe"
+        "recipes": "worldstudios_world:iron_lunge_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

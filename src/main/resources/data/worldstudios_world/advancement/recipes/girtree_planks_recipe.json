@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "worldstudios_world:girtree_planks_recipe"
+        "recipes": "worldstudios_world:girtree_planks_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

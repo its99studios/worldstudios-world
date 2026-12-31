@@ -18,17 +18,15 @@
     "its_darker_than_normal_0": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "worldstudios_world:darkened_sands"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "worldstudios_world:darkened_sands"
             }
           }
-        ]
+        }
       }
     }
   },

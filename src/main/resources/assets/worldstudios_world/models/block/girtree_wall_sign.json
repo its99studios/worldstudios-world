@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_wall_sign",
+  "textures": {
+    "all": "worldstudios_world:block/signs/girtree_sign",
+    "particle": "worldstudios_world:block/girtree_planks"
+  }
+}
