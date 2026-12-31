@@ -1183,5 +1183,7 @@
   "biome.worldstudios_world.void_world": "Void World",
   "item.worldstudios_world.groundstone": "Groundstone",
   "advancements.not_the_end.descr": "Reach the Far Ends.",
-  "advancements.not_the_end.title": "Not The End"
+  "advancements.not_the_end.title": "Not The End",
+  "advancements.the_last_end.descr": "Visit all biomes of the Far Ends.",
+  "advancements.the_last_end.title": "The Last End"
 }
