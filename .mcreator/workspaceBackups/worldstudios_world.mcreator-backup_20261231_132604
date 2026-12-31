@@ -74,9 +74,6 @@
           "src/main/java/net/mcreator/worldstudiosworld/client/renderer/item/EnderHelmetArmor.java",
           "src/main/resources/assets/worldstudios_world/equipment/ender_helmet.json",
           "src/main/resources/assets/worldstudios_world/models/item/ender_helmet_helmet.json",
-          "src/main/resources/assets/worldstudios_world/items/ender_helmet_chestplate.json",
-          "src/main/resources/assets/worldstudios_world/items/ender_helmet_boots.json",
-          "src/main/resources/assets/worldstudios_world/items/ender_helmet_leggings.json",
           "src/main/resources/assets/worldstudios_world/items/ender_helmet_helmet.json"
         ]
       }
@@ -157,7 +154,10 @@
       "locked_code": false,
       "registry_name": "acid",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_acid_gunpowder.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_acid_dragon_breath.json"
+        ]
       }
     },
     {
@@ -179,7 +179,10 @@
       "locked_code": false,
       "registry_name": "acid_ii",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_acid_ii_dragon_breath.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_acid_ii_gunpowder.json"
+        ]
       }
     },
     {
@@ -246,7 +249,9 @@
       "registry_name": "acid_potion_recipe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/recipe/brewing/AcidPotionRecipeBrewingRecipe.java"
+          "src/main/resources/data/worldstudios_world/recipe/brewing/lingering_acid_potion_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_acid_potion_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/acid_potion_recipe.json"
         ]
       }
     },
@@ -258,7 +263,9 @@
       "registry_name": "acid_ii_potion_recipe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/recipe/brewing/AcidIIPotionRecipeBrewingRecipe.java"
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_acid_ii_potion_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/lingering_acid_ii_potion_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/acid_ii_potion_recipe.json"
         ]
       }
     },
@@ -598,7 +605,7 @@
       "registry_name": "wastes",
       "metadata": {
         "files": [
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/wastes_tree.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/wastes_tree.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/wastes_tree.json",
           "src/main/resources/data/worldstudios_world/worldgen/biome/wastes.json"
         ]
@@ -626,11 +633,11 @@
         "files": [
           "src/main/resources/assets/worldstudios_world/models/block/urainium_chunk.json",
           "src/main/resources/assets/worldstudios_world/blockstates/urainium_chunk.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/urainium_chunk.json",
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/urainium_chunk_biome_modifier.json",
           "src/main/resources/assets/worldstudios_world/models/item/urainium_chunk.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/UrainiumChunkBlock.java",
           "src/main/resources/assets/worldstudios_world/items/urainium_chunk.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/urainium_chunk.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/urainium_chunk.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/urainium_chunk.json"
         ]
@@ -1040,12 +1047,12 @@
       "registry_name": "gravite_islands",
       "metadata": {
         "files": [
+          "src/main/resources/data/worldstudios_world/worldgen/feature/gravite_islands_tree.json",
           "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/GraviteIslandsTrunkDecorator.java",
           "src/main/resources/data/worldstudios_world/worldgen/biome/gravite_islands.json",
           "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/GraviteIslandsFruitDecorator.java",
           "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/GraviteIslandsLeaveDecorator.java",
-          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/gravite_islands_tree.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/gravite_islands_tree.json"
+          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/gravite_islands_tree.json"
         ]
       }
     },
@@ -1786,7 +1793,9 @@
       "locked_code": false,
       "registry_name": "sparkles_extension",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/context_int_provider/fuel/sparkles_extension.json"
+        ]
       }
     },
     {
@@ -1870,7 +1879,10 @@
       "locked_code": false,
       "registry_name": "fairy_brew",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_fairy_brew_gunpowder.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_fairy_brew_dragon_breath.json"
+        ]
       }
     },
     {
@@ -1881,7 +1893,9 @@
       "registry_name": "fairy_brew_recipe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/recipe/brewing/FairyBrewRecipeBrewingRecipe.java"
+          "src/main/resources/data/worldstudios_world/recipe/brewing/fairy_brew_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_fairy_brew_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/lingering_fairy_brew_recipe.json"
         ]
       }
     },
@@ -2026,7 +2040,7 @@
           "src/main/resources/assets/worldstudios_world/models/item/gyrule_ore.json",
           "src/main/resources/assets/worldstudios_world/items/gyrule_ore.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/gyrule_ore.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/gyrule_ore.json"
+          "src/main/resources/data/worldstudios_world/worldgen/feature/gyrule_ore.json"
         ]
       }
     },
@@ -3098,11 +3112,11 @@
           "src/main/resources/assets/worldstudios_world/models/block/blazite_ore.json",
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/blazite_ore_biome_modifier.json",
           "src/main/resources/assets/worldstudios_world/items/blazite_ore.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/blazite_ore.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/blazite_ore.json",
           "src/main/resources/assets/worldstudios_world/blockstates/blazite_ore.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/BlaziteOreBlock.java",
-          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/blazite_ore.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/blazite_ore.json"
+          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/blazite_ore.json"
         ]
       }
     },
@@ -4052,7 +4066,10 @@
       "locked_code": false,
       "registry_name": "potion_of_icing",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_potion_of_icing_dragon_breath.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_potion_of_icing_gunpowder.json"
+        ]
       }
     },
     {
@@ -4062,7 +4079,10 @@
       "locked_code": false,
       "registry_name": "potion_of_icing_ii",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_potion_of_icing_ii_dragon_breath.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_potion_of_icing_ii_gunpowder.json"
+        ]
       }
     },
     {
@@ -4310,7 +4330,9 @@
       "registry_name": "potion_of_icing_recipe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/recipe/brewing/PotionOfIcingRecipeBrewingRecipe.java"
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_of_icing_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_of_icing_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/lingering_potion_of_icing_recipe.json"
         ]
       }
     },
@@ -4322,7 +4344,9 @@
       "registry_name": "potion_of_icing_ii_recipe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/recipe/brewing/PotionOfIcingIIRecipeBrewingRecipe.java"
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_of_icing_ii_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/lingering_potion_of_icing_ii_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_of_icing_ii_recipe.json"
         ]
       }
     },
@@ -4439,7 +4463,10 @@
       "locked_code": false,
       "registry_name": "radiated_potion",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_radiated_potion_gunpowder.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_radiated_potion_dragon_breath.json"
+        ]
       }
     },
     {
@@ -4449,7 +4476,10 @@
       "locked_code": false,
       "registry_name": "extremely_radiated_potion",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_extremely_radiated_potion_gunpowder.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_extremely_radiated_potion_dragon_breath.json"
+        ]
       }
     },
     {
@@ -4460,7 +4490,9 @@
       "registry_name": "radiated_potion_recipe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/recipe/brewing/RadiatedPotionRecipeBrewingRecipe.java"
+          "src/main/resources/data/worldstudios_world/recipe/brewing/lingering_radiated_potion_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/radiated_potion_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_radiated_potion_recipe.json"
         ]
       }
     },
@@ -4472,7 +4504,9 @@
       "registry_name": "extremely_radiated_potion_recipe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/recipe/brewing/ExtremelyRadiatedPotionRecipeBrewingRecipe.java"
+          "src/main/resources/data/worldstudios_world/recipe/brewing/lingering_extremely_radiated_potion_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/extremely_radiated_potion_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_extremely_radiated_potion_recipe.json"
         ]
       }
     },
@@ -5403,10 +5437,10 @@
       "registry_name": "icey_grass",
       "metadata": {
         "files": [
+          "src/main/resources/data/worldstudios_world/worldgen/feature/icey_grass.json",
           "src/main/resources/assets/worldstudios_world/models/block/icey_grass.json",
           "src/main/resources/assets/worldstudios_world/blockstates/icey_grass.json",
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/icey_grass_biome_modifier.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/icey_grass.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/icey_grass.json",
           "src/main/resources/assets/worldstudios_world/models/item/icey_grass.json",
           "src/main/resources/assets/worldstudios_world/items/icey_grass.json",
@@ -5422,7 +5456,10 @@
       "locked_code": false,
       "registry_name": "everything",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_everything_dragon_breath.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_everything_gunpowder.json"
+        ]
       }
     },
     {
@@ -5649,10 +5686,10 @@
         "files": [
           "src/main/resources/assets/worldstudios_world/blockstates/ignightium_ore.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/ignightium_ore.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/ignightium_ore.json",
           "src/main/resources/assets/worldstudios_world/models/block/ignightium_ore.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/IgnightiumOreBlock.java",
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/ignightium_ore_biome_modifier.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/ignightium_ore.json",
           "src/main/resources/assets/worldstudios_world/models/item/ignightium_ore.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/ignightium_ore.json",
           "src/main/resources/assets/worldstudios_world/items/ignightium_ore.json"
@@ -6673,7 +6710,10 @@
       "locked_code": false,
       "registry_name": "potion_of_the_dark_arts",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_potion_of_the_dark_arts_gunpowder.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_potion_of_the_dark_arts_dragon_breath.json"
+        ]
       }
     },
     {
@@ -7945,8 +7985,8 @@
           "src/main/resources/assets/worldstudios_world/models/item/branite_ore.json",
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/branite_ore_biome_modifier.json",
           "src/main/resources/assets/worldstudios_world/items/branite_ore.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/branite_ore.json",
           "src/main/resources/assets/worldstudios_world/models/block/branite_ore.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/branite_ore.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/branite_ore.json"
         ]
       }
@@ -8160,7 +8200,10 @@
       "locked_code": false,
       "registry_name": "sharp_potion",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_sharp_potion_gunpowder.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_sharp_potion_dragon_breath.json"
+        ]
       }
     },
     {
@@ -8257,7 +8300,7 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/worldstudiosworld/block/AmethesiumOreBlock.java",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/amethesium_ore.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/amethesium_ore.json",
           "src/main/resources/assets/worldstudios_world/blockstates/amethesium_ore.json",
           "src/main/resources/assets/worldstudios_world/models/block/amethesium_ore.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/amethesium_ore.json",
@@ -8735,7 +8778,10 @@
       "locked_code": false,
       "registry_name": "intelligence",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_intelligence_dragon_breath.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_intelligence_gunpowder.json"
+        ]
       }
     },
     {
@@ -8746,7 +8792,9 @@
       "registry_name": "potion_of_intelligence_recipe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/recipe/brewing/PotionOfIntelligenceRecipeBrewingRecipe.java"
+          "src/main/resources/data/worldstudios_world/recipe/brewing/lingering_potion_of_intelligence_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_of_intelligence_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_of_intelligence_recipe.json"
         ]
       }
     },
@@ -8785,10 +8833,10 @@
       "registry_name": "cuteplant",
       "metadata": {
         "files": [
+          "src/main/resources/data/worldstudios_world/worldgen/feature/cuteplant.json",
           "src/main/resources/assets/worldstudios_world/models/item/cuteplant.json",
           "src/main/resources/assets/worldstudios_world/blockstates/cuteplant.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/cuteplant.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/cuteplant.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/cuteplant.json",
           "src/main/resources/assets/worldstudios_world/models/block/cuteplant.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/CuteplantBlock.java",
@@ -9098,12 +9146,16 @@
         "files": [
           "src/main/java/net/mcreator/worldstudiosworld/block/SouldustSignBlock.java",
           "src/main/resources/assets/worldstudios_world/items/souldust_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_sign_rot_1.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_wall_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_sign_rot_3.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/souldust_sign.json",
           "src/main/resources/assets/worldstudios_world/models/item/souldust_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_sign_rot_2.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/SouldustWallSignBlock.java",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_sign_rot_0.json",
           "src/main/resources/assets/worldstudios_world/blockstates/souldust_sign.json",
-          "src/main/resources/assets/worldstudios_world/blockstates/souldust_wall_sign.json",
-          "src/main/resources/assets/worldstudios_world/models/block/souldust_sign.json"
+          "src/main/resources/assets/worldstudios_world/blockstates/souldust_wall_sign.json"
         ]
       }
     },
@@ -9115,14 +9167,22 @@
       "registry_name": "souldust_hanging_sign",
       "metadata": {
         "files": [
-          "src/main/resources/assets/worldstudios_world/models/block/souldust_hanging_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_hanging_sign_rot_3.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_hanging_sign_attached_rot_2.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_wall_hanging_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_hanging_sign_rot_0.json",
+          "src/main/resources/assets/worldstudios_world/blockstates/souldust_hanging_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_hanging_sign_attached_rot_1.json",
+          "src/main/resources/data/worldstudios_world/loot_table/blocks/souldust_hanging_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_hanging_sign_rot_2.json",
+          "src/main/java/net/mcreator/worldstudiosworld/block/SouldustHangingSignBlock.java",
+          "src/main/resources/assets/worldstudios_world/blockstates/souldust_wall_hanging_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_hanging_sign_attached_rot_0.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/SouldustWallHangingSignBlock.java",
           "src/main/resources/assets/worldstudios_world/items/souldust_hanging_sign.json",
-          "src/main/resources/assets/worldstudios_world/blockstates/souldust_hanging_sign.json",
-          "src/main/resources/data/worldstudios_world/loot_table/blocks/souldust_hanging_sign.json",
-          "src/main/resources/assets/worldstudios_world/models/item/souldust_hanging_sign.json",
-          "src/main/java/net/mcreator/worldstudiosworld/block/SouldustHangingSignBlock.java",
-          "src/main/resources/assets/worldstudios_world/blockstates/souldust_wall_hanging_sign.json"
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_hanging_sign_attached_rot_3.json",
+          "src/main/resources/assets/worldstudios_world/models/block/souldust_hanging_sign_rot_1.json",
+          "src/main/resources/assets/worldstudios_world/models/item/souldust_hanging_sign.json"
         ]
       }
     },
@@ -9161,7 +9221,9 @@
       "locked_code": false,
       "registry_name": "souldust_leaves_composting",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/context_int_provider/compostable/souldust_leaves_composting.json"
+        ]
       }
     },
     {
@@ -9368,8 +9430,8 @@
       "metadata": {
         "files": [
           "src/main/resources/data/worldstudios_world/worldgen/biome/alones.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/alones_tree.json",
           "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/AlonesLeaveDecorator.java",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/alones_tree.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/alones_tree.json",
           "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/AlonesTrunkDecorator.java"
         ]
@@ -9572,11 +9634,11 @@
           "src/main/resources/data/worldstudios_world/loot_table/blocks/graystone.json",
           "src/main/resources/assets/worldstudios_world/models/item/graystone.json",
           "src/main/resources/assets/worldstudios_world/blockstates/graystone.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/graystone.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/graystone.json",
           "src/main/resources/assets/worldstudios_world/items/graystone.json",
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/graystone_biome_modifier.json",
-          "src/main/resources/assets/worldstudios_world/models/block/graystone.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/graystone.json"
+          "src/main/resources/assets/worldstudios_world/models/block/graystone.json"
         ]
       }
     },
@@ -9636,13 +9698,13 @@
       "registry_name": "dual_weed",
       "metadata": {
         "files": [
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/dual_weed.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/dual_weed.json",
           "src/main/resources/assets/worldstudios_world/items/dual_weed.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/DualWeedBlock.java",
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/dual_weed_biome_modifier.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/dual_weed.json",
           "src/main/resources/assets/worldstudios_world/models/block/dual_weed.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/dual_weed.json",
           "src/main/resources/assets/worldstudios_world/models/item/dual_weed.json",
           "src/main/resources/assets/worldstudios_world/models/block/dual_weed_bottom.json",
           "src/main/resources/assets/worldstudios_world/blockstates/dual_weed.json"
@@ -9792,10 +9854,10 @@
       "metadata": {
         "files": [
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/eyeflower_biome_modifier.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/eyeflower.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/eyeflower.json",
           "src/main/resources/assets/worldstudios_world/items/eyeflower.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/EyeflowerBlock.java",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/eyeflower.json",
           "src/main/resources/assets/worldstudios_world/blockstates/eyeflower.json",
           "src/main/resources/assets/worldstudios_world/models/item/eyeflower.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/eyeflower.json",
@@ -10238,12 +10300,13 @@
       "registry_name": "darkened_sands",
       "metadata": {
         "files": [
+          "src/main/resources/data/worldstudios_world/worldgen/feature/darkened_sands_tree.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/darkened_sands_tree.json",
           "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/DarkenedSandsLeaveDecorator.java",
           "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/DarkenedSandsFruitDecorator.java",
           "src/main/resources/data/worldstudios_world/worldgen/biome/darkened_sands.json",
           "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/DarkenedSandsTrunkDecorator.java",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/darkened_sands_tree.json"
+          "src/main/resources/data/worldstudios_world/worldgen/material_rule/darkened_sands_surface.json"
         ]
       }
     },
@@ -10517,11 +10580,15 @@
           "src/main/java/net/mcreator/worldstudiosworld/block/GirtreeWallSignBlock.java",
           "src/main/java/net/mcreator/worldstudiosworld/block/GirtreeSignBlock.java",
           "src/main/resources/assets/worldstudios_world/items/girtree_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_sign_rot_1.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_wall_sign.json",
           "src/main/resources/assets/worldstudios_world/blockstates/girtree_wall_sign.json",
-          "src/main/resources/assets/worldstudios_world/models/block/girtree_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_sign_rot_2.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/girtree_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_sign_rot_3.json",
           "src/main/resources/assets/worldstudios_world/blockstates/girtree_sign.json",
-          "src/main/resources/assets/worldstudios_world/models/item/girtree_sign.json"
+          "src/main/resources/assets/worldstudios_world/models/item/girtree_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_sign_rot_0.json"
         ]
       }
     },
@@ -10534,13 +10601,21 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/worldstudios_world/models/item/girtree_hanging_sign.json",
-          "src/main/resources/assets/worldstudios_world/items/girtree_hanging_sign.json",
-          "src/main/resources/assets/worldstudios_world/blockstates/girtree_hanging_sign.json",
-          "src/main/resources/data/worldstudios_world/loot_table/blocks/girtree_hanging_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_hanging_sign_rot_2.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_wall_hanging_sign.json",
           "src/main/resources/assets/worldstudios_world/blockstates/girtree_wall_hanging_sign.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/GirtreeHangingSignBlock.java",
           "src/main/java/net/mcreator/worldstudiosworld/block/GirtreeWallHangingSignBlock.java",
-          "src/main/resources/assets/worldstudios_world/models/block/girtree_hanging_sign.json"
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_hanging_sign_attached_rot_1.json",
+          "src/main/resources/assets/worldstudios_world/items/girtree_hanging_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_hanging_sign_rot_1.json",
+          "src/main/resources/assets/worldstudios_world/blockstates/girtree_hanging_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_hanging_sign_attached_rot_0.json",
+          "src/main/resources/data/worldstudios_world/loot_table/blocks/girtree_hanging_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_hanging_sign_attached_rot_3.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_hanging_sign_rot_0.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_hanging_sign_attached_rot_2.json",
+          "src/main/resources/assets/worldstudios_world/models/block/girtree_hanging_sign_rot_3.json"
         ]
       }
     },
@@ -10579,7 +10654,9 @@
       "locked_code": false,
       "registry_name": "girtree_leaves_composting",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/context_int_provider/compostable/girtree_leaves_composting.json"
+        ]
       }
     },
     {
@@ -10839,7 +10916,7 @@
       "registry_name": "dirty_water_source",
       "metadata": {
         "files": [
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/dirty_water_source.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/dirty_water_source.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/dirty_water_source.json",
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/dirty_water_source_biome_modifier.json"
         ]
@@ -11014,7 +11091,10 @@
       "locked_code": false,
       "registry_name": "thirst",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_thirst_gunpowder.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_thirst_dragon_breath.json"
+        ]
       }
     },
     {
@@ -11024,7 +11104,10 @@
       "locked_code": false,
       "registry_name": "thirst_ii",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/recipe/brewing/potion_thirst_ii_gunpowder.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_potion_thirst_ii_dragon_breath.json"
+        ]
       }
     },
     {
@@ -11035,7 +11118,7 @@
       "registry_name": "thirst_recipe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/recipe/brewing/ThirstRecipeBrewingRecipe.java"
+          "src/main/resources/data/worldstudios_world/recipe/brewing/thirst_recipe.json"
         ]
       }
     },
@@ -11047,7 +11130,9 @@
       "registry_name": "thirst_ii_recipe",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/recipe/brewing/ThirstIIRecipeBrewingRecipe.java"
+          "src/main/resources/data/worldstudios_world/recipe/brewing/splash_thirst_ii_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/thirst_ii_recipe.json",
+          "src/main/resources/data/worldstudios_world/recipe/brewing/lingering_thirst_ii_recipe.json"
         ]
       }
     },
@@ -11078,6 +11163,8 @@
       "metadata": {
         "files": [
           "src/main/resources/data/worldstudios_world/trim_pattern/ironhide.json",
+          "src/main/resources/assets/worldstudios_world/textures/trims/entity/humanoid/ironhide.png.mcmeta",
+          "src/main/resources/assets/worldstudios_world/textures/trims/entity/humanoid_leggings/ironhide.png.mcmeta",
           "src/main/resources/data/worldstudios_world/recipe/ironhide_armor_trim_smithing_template_smithing_trim.json"
         ]
       }
@@ -11179,9 +11266,9 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/worldstudiosworld/block/TravertineBlock.java",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/travertine.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/travertine.json",
           "src/main/resources/assets/worldstudios_world/models/block/travertine.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/travertine.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/travertine.json",
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/travertine_biome_modifier.json",
           "src/main/resources/assets/worldstudios_world/models/item/travertine.json",
@@ -11203,7 +11290,7 @@
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/tallmoss_biome_modifier.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/tallmoss.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/TallmossBlock.java",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/tallmoss.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/tallmoss.json",
           "src/main/resources/assets/worldstudios_world/items/tallmoss.json",
           "src/main/resources/assets/worldstudios_world/models/block/tallmoss.json",
           "src/main/resources/assets/worldstudios_world/models/item/tallmoss.json"
@@ -11840,7 +11927,8 @@
       "registry_name": "nether_wastes",
       "metadata": {
         "files": [
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/nether_wastes_tree.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/nether_wastes_tree.json",
+          "src/main/resources/data/worldstudios_world/worldgen/material_rule/nether_wastes_any_surface.json",
           "src/main/resources/data/worldstudios_world/worldgen/biome/nether_wastes.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/nether_wastes_tree.json"
         ]
@@ -11870,7 +11958,7 @@
       "registry_name": "end_nezium_ore",
       "metadata": {
         "files": [
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/end_nezium_ore.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/end_nezium_ore.json",
           "src/main/resources/assets/worldstudios_world/items/end_nezium_ore.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/end_nezium_ore.json",
           "src/main/resources/assets/worldstudios_world/models/item/end_nezium_ore.json",
@@ -12178,10 +12266,10 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/worldstudios_world/items/voided_end_stone.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/voided_end_stone.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/voided_end_stone.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/voided_end_stone.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/VoidedEndStoneBlock.java",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/voided_end_stone.json",
           "src/main/resources/assets/worldstudios_world/models/block/voided_end_stone.json",
           "src/main/resources/assets/worldstudios_world/blockstates/voided_end_stone.json",
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/voided_end_stone_biome_modifier.json",
@@ -12198,8 +12286,8 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/VoidlandsFruitDecorator.java",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/voidlands_tree.json",
           "src/main/resources/data/worldstudios_world/worldgen/biome/voidlands.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/voidlands_tree.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/voidlands_tree.json"
         ]
       }
@@ -12224,12 +12312,12 @@
         "files": [
           "src/main/java/net/mcreator/worldstudiosworld/block/VoidBlockBlock.java",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/void_block.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/void_block.json",
           "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/void_block_biome_modifier.json",
           "src/main/resources/assets/worldstudios_world/models/item/void_block.json",
           "src/main/resources/assets/worldstudios_world/items/void_block.json",
           "src/main/resources/assets/worldstudios_world/blockstates/void_block.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/void_block.json",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/void_block.json",
           "src/main/resources/assets/worldstudios_world/models/block/void_block.json"
         ]
       }
@@ -12259,10 +12347,11 @@
       "registry_name": "halflands",
       "metadata": {
         "files": [
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/halflands_tree.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/halflands_tree.json",
           "src/main/resources/data/worldstudios_world/worldgen/biome/halflands.json",
-          "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/HalflandsFruitDecorator.java"
+          "src/main/resources/data/worldstudios_world/worldgen/feature/halflands_tree.json",
+          "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/HalflandsFruitDecorator.java",
+          "src/main/resources/data/worldstudios_world/worldgen/material_rule/halflands_surface.json"
         ]
       }
     },
@@ -12435,7 +12524,7 @@
       "registry_name": "the_dark",
       "metadata": {
         "files": [
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/the_dark_tree.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/the_dark_tree.json",
           "src/main/resources/data/worldstudios_world/worldgen/biome/the_dark.json",
           "src/main/resources/data/worldstudios_world/worldgen/placed_feature/the_dark_tree.json"
         ]
@@ -12828,14 +12917,18 @@
       "registry_name": "chorus_sign",
       "metadata": {
         "files": [
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_sign_rot_1.json",
           "src/main/java/net/mcreator/worldstudiosworld/block/ChorusWallSignBlock.java",
           "src/main/java/net/mcreator/worldstudiosworld/block/ChorusSignBlock.java",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/chorus_sign.json",
           "src/main/resources/assets/worldstudios_world/blockstates/chorus_sign.json",
-          "src/main/resources/assets/worldstudios_world/models/block/chorus_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_sign_rot_2.json",
           "src/main/resources/assets/worldstudios_world/models/item/chorus_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_sign_rot_3.json",
           "src/main/resources/assets/worldstudios_world/blockstates/chorus_wall_sign.json",
-          "src/main/resources/assets/worldstudios_world/items/chorus_sign.json"
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_sign_rot_0.json",
+          "src/main/resources/assets/worldstudios_world/items/chorus_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_wall_sign.json"
         ]
       }
     },
@@ -12847,14 +12940,22 @@
       "registry_name": "chorus_hanging_sign",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/block/ChorusWallHangingSignBlock.java",
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_hanging_sign_attached_rot_1.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/chorus_hanging_sign.json",
           "src/main/resources/assets/worldstudios_world/models/item/chorus_hanging_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_hanging_sign_rot_2.json",
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_hanging_sign_attached_rot_3.json",
           "src/main/resources/assets/worldstudios_world/blockstates/chorus_hanging_sign.json",
-          "src/main/java/net/mcreator/worldstudiosworld/block/ChorusHangingSignBlock.java",
           "src/main/resources/assets/worldstudios_world/blockstates/chorus_wall_hanging_sign.json",
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_hanging_sign_attached_rot_0.json",
           "src/main/resources/assets/worldstudios_world/items/chorus_hanging_sign.json",
-          "src/main/resources/assets/worldstudios_world/models/block/chorus_hanging_sign.json"
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_hanging_sign_rot_1.json",
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_wall_hanging_sign.json",
+          "src/main/java/net/mcreator/worldstudiosworld/block/ChorusWallHangingSignBlock.java",
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_hanging_sign_attached_rot_2.json",
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_hanging_sign_rot_3.json",
+          "src/main/java/net/mcreator/worldstudiosworld/block/ChorusHangingSignBlock.java",
+          "src/main/resources/assets/worldstudios_world/models/block/chorus_hanging_sign_rot_0.json"
         ]
       }
     },
@@ -12893,7 +12994,9 @@
       "locked_code": false,
       "registry_name": "chorus_leaves_composting",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/data/worldstudios_world/context_int_provider/compostable/chorus_leaves_composting.json"
+        ]
       }
     },
     {
@@ -13156,37 +13259,6 @@
       }
     },
     {
-      "name": "VoidtreeLog",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "voidtree_log",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/worldstudios_world/items/voidtree_log.json",
-          "src/main/resources/assets/worldstudios_world/models/block/voidtree_log.json",
-          "src/main/java/net/mcreator/worldstudiosworld/block/VoidtreeLogBlock.java",
-          "src/main/resources/data/worldstudios_world/loot_table/blocks/voidtree_log.json",
-          "src/main/resources/assets/worldstudios_world/models/item/voidtree_log.json",
-          "src/main/resources/assets/worldstudios_world/blockstates/voidtree_log.json"
-        ]
-      }
-    },
-    {
-      "name": "VoidWorld",
-      "type": "biome",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "void_world",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/void_world_tree.json",
-          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/void_world_tree.json",
-          "src/main/resources/data/worldstudios_world/worldgen/biome/void_world.json"
-        ]
-      }
-    },
-    {
       "name": "Corpse",
       "type": "livingentity",
       "compiles": true,
@@ -13232,40 +13304,6 @@
         ],
         "files": [
           "src/main/java/net/mcreator/worldstudiosworld/procedures/SpawnCorpseOnDeathProcedure.java"
-        ]
-      }
-    },
-    {
-      "name": "CorpseOnEntityTickUpdate",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "corpse_on_entity_tick_update",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ],
-        "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/procedures/CorpseOnEntityTickUpdateProcedure.java"
         ]
       }
     },
@@ -13331,55 +13369,6 @@
       }
     },
     {
-      "name": "MuddyDarkstone",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "muddy_darkstone",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/worldstudios_world/models/item/muddy_darkstone.json",
-          "src/main/resources/assets/worldstudios_world/blockstates/muddy_darkstone.json",
-          "src/main/resources/data/worldstudios_world/loot_table/blocks/muddy_darkstone.json",
-          "src/main/resources/assets/worldstudios_world/models/block/muddy_darkstone.json",
-          "src/main/java/net/mcreator/worldstudiosworld/block/MuddyDarkstoneBlock.java",
-          "src/main/resources/assets/worldstudios_world/items/muddy_darkstone.json"
-        ]
-      }
-    },
-    {
-      "name": "TheLounges",
-      "type": "biome",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "the_lounges",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/TheLoungesFruitDecorator.java",
-          "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/TheLoungesLeaveDecorator.java",
-          "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/TheLoungesTrunkDecorator.java",
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/the_lounges_tree.json",
-          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/the_lounges_tree.json",
-          "src/main/resources/data/worldstudios_world/worldgen/biome/the_lounges.json"
-        ]
-      }
-    },
-    {
-      "name": "ChorusLeafRoof",
-      "type": "feature",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "chorus_leaf_roof",
-      "metadata": {
-        "has_nbt_structure": true,
-        "files": [
-          "src/main/resources/data/worldstudios_world/worldgen/configured_feature/chorus_leaf_roof.json",
-          "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/chorus_leaf_roof_biome_modifier.json",
-          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/chorus_leaf_roof.json"
-        ]
-      }
-    },
-    {
       "name": "Worldtest",
       "type": "command",
       "compiles": true,
@@ -13410,6 +13399,95 @@
         ],
         "files": [
           "src/main/java/net/mcreator/worldstudiosworld/procedures/SetupWorldtestProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GrassPatch",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "grass_patch",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/grass_patch_biome_modifier.json",
+          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/grass_patch.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/grass_patch.json"
+        ]
+      }
+    },
+    {
+      "name": "ChorusLeafRoof",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "metadata": {
+        "has_nbt_structure": true,
+        "files": [
+          "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/chorus_leaf_roof_biome_modifier.json",
+          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/chorus_leaf_roof.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/chorus_leaf_roof.json"
+        ]
+      }
+    },
+    {
+      "name": "MuddyDarkstone",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/worldstudios_world/models/item/muddy_darkstone.json",
+          "src/main/resources/assets/worldstudios_world/blockstates/muddy_darkstone.json",
+          "src/main/resources/data/worldstudios_world/loot_table/blocks/muddy_darkstone.json",
+          "src/main/resources/assets/worldstudios_world/models/block/muddy_darkstone.json",
+          "src/main/java/net/mcreator/worldstudiosworld/block/MuddyDarkstoneBlock.java",
+          "src/main/resources/assets/worldstudios_world/items/muddy_darkstone.json"
+        ]
+      }
+    },
+    {
+      "name": "TheLounges",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/TheLoungesFruitDecorator.java",
+          "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/TheLoungesLeaveDecorator.java",
+          "src/main/java/net/mcreator/worldstudiosworld/world/features/treedecorators/TheLoungesTrunkDecorator.java",
+          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/the_lounges_tree.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/the_lounges_tree.json",
+          "src/main/resources/data/worldstudios_world/worldgen/biome/the_lounges.json"
+        ]
+      }
+    },
+    {
+      "name": "VoidtreeLog",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/worldstudios_world/items/voidtree_log.json",
+          "src/main/resources/assets/worldstudios_world/models/block/voidtree_log.json",
+          "src/main/java/net/mcreator/worldstudiosworld/block/VoidtreeLogBlock.java",
+          "src/main/resources/data/worldstudios_world/loot_table/blocks/voidtree_log.json",
+          "src/main/resources/assets/worldstudios_world/models/item/voidtree_log.json",
+          "src/main/resources/assets/worldstudios_world/blockstates/voidtree_log.json"
+        ]
+      }
+    },
+    {
+      "name": "VoidWorld",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "metadata": {
+        "files": [
+          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/void_world_tree.json",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/void_world_tree.json",
+          "src/main/resources/data/worldstudios_world/worldgen/biome/void_world.json"
         ]
       }
     }
@@ -13920,6 +13998,9 @@
     "ITEMS:mod:staffs": [
       "CUSTOM:ChorusStaff"
     ],
+    "BIOMES:mod:is_far_ends": [
+      "CUSTOM:TheDark"
+    ],
     "ITEMS:minecraft:pickaxes": [
       "~ChorusStaff@CUSTOM:ChorusStaff",
       "~NeziumLunge@CUSTOM:NeziumLunge",
@@ -14097,6 +14178,114 @@
       "~BrainFluid@CUSTOM:BrainFluid",
       "~AcidFluid@CUSTOM:AcidFluid"
     ],
+    "BLOCKS:minecraft:blocks_motion_no_leaves": [
+      "~VoidtreeLog@CUSTOM:VoidtreeLog",
+      "~MuddyDarkstone@CUSTOM:MuddyDarkstone",
+      "~ChorusHangingSign@CUSTOM:ChorusHangingSign",
+      "~ChorusHangingSign@CUSTOM:ChorusHangingSign.wall",
+      "~ChorusPressurePlate@CUSTOM:ChorusPressurePlate",
+      "~ChorusTrapdoor@CUSTOM:ChorusTrapdoor",
+      "~ChorusDoor@CUSTOM:ChorusDoor",
+      "~ChorusFenceGate@CUSTOM:ChorusFenceGate",
+      "~ChorusFence@CUSTOM:ChorusFence",
+      "~ChorusSlab@CUSTOM:ChorusSlab",
+      "~ChorusStairs@CUSTOM:ChorusStairs",
+      "~ChorusPlanks@CUSTOM:ChorusPlanks",
+      "~StrippedChorusWood@CUSTOM:StrippedChorusWood",
+      "~StrippedChorusLog@CUSTOM:StrippedChorusLog",
+      "~ChorusWood@CUSTOM:ChorusWood",
+      "~ChorusLog@CUSTOM:ChorusLog",
+      "~DarkenedPortalFrame@CUSTOM:DarkenedPortalFrame",
+      "~Darkstone@CUSTOM:Darkstone",
+      "~Halfstone@CUSTOM:Halfstone",
+      "~VoidBlock@CUSTOM:VoidBlock",
+      "~VoidedEndStone@CUSTOM:VoidedEndStone",
+      "~EndNeziumOre@CUSTOM:EndNeziumOre",
+      "~Trasherrack@CUSTOM:Trasherrack",
+      "~CheapPoint@CUSTOM:CheapPoint",
+      "~Travertine@CUSTOM:Travertine",
+      "~Girstone@CUSTOM:Girstone",
+      "~SoggyDarkenedSand@CUSTOM:SoggyDarkenedSand",
+      "~GirtreeHangingSign@CUSTOM:GirtreeHangingSign",
+      "~GirtreeHangingSign@CUSTOM:GirtreeHangingSign.wall",
+      "~GirtreePressurePlate@CUSTOM:GirtreePressurePlate",
+      "~GirtreeTrapdoor@CUSTOM:GirtreeTrapdoor",
+      "~GirtreeDoor@CUSTOM:GirtreeDoor",
+      "~GirtreeFenceGate@CUSTOM:GirtreeFenceGate",
+      "~GirtreeFence@CUSTOM:GirtreeFence",
+      "~GirtreeSlab@CUSTOM:GirtreeSlab",
+      "~GirtreeStairs@CUSTOM:GirtreeStairs",
+      "~GirtreePlanks@CUSTOM:GirtreePlanks",
+      "~StrippedGirtreeWood@CUSTOM:StrippedGirtreeWood",
+      "~StrippedGirtreeLog@CUSTOM:StrippedGirtreeLog",
+      "~GirtreeWood@CUSTOM:GirtreeWood",
+      "~GirtreeLog@CUSTOM:GirtreeLog",
+      "~DarkenedSand@CUSTOM:DarkenedSand",
+      "~DirtChest@CUSTOM:DirtChest",
+      "~SouldustGravite@CUSTOM:SouldustGravite",
+      "~BreakableBedrock@CUSTOM:BreakableBedrock",
+      "~Graystone@CUSTOM:Graystone",
+      "~SouldustHangingSign@CUSTOM:SouldustHangingSign.wall",
+      "~SouldustHangingSign@CUSTOM:SouldustHangingSign",
+      "~SouldustPressurePlate@CUSTOM:SouldustPressurePlate",
+      "~SouldustTrapdoor@CUSTOM:SouldustTrapdoor",
+      "~SouldustDoor@CUSTOM:SouldustDoor",
+      "~SouldustFenceGate@CUSTOM:SouldustFenceGate",
+      "~SouldustFence@CUSTOM:SouldustFence",
+      "~SouldustSlab@CUSTOM:SouldustSlab",
+      "~SouldustStairs@CUSTOM:SouldustStairs",
+      "~SouldustPlanks@CUSTOM:SouldustPlanks",
+      "~StrippedSouldustWood@CUSTOM:StrippedSouldustWood",
+      "~StrippedSouldustLog@CUSTOM:StrippedSouldustLog",
+      "~SouldustWood@CUSTOM:SouldustWood",
+      "~SouldustLog@CUSTOM:SouldustLog",
+      "~AmethesiumOre@CUSTOM:AmethesiumOre",
+      "~BraniteOre@CUSTOM:BraniteOre",
+      "~BlockOfFlint@CUSTOM:BlockOfFlint",
+      "~Ignyite@CUSTOM:Ignyite",
+      "~IcePillar@CUSTOM:IcePillar",
+      "~IgnightiumBlock@CUSTOM:IgnightiumBlock",
+      "~IgnightiumOre@CUSTOM:IgnightiumOre",
+      "~NacorPressurePlate@CUSTOM:NacorPressurePlate",
+      "~NacorFenceGate@CUSTOM:NacorFenceGate",
+      "~NacorFence@CUSTOM:NacorFence",
+      "~NacorSlab@CUSTOM:NacorSlab",
+      "~NacorStairs@CUSTOM:NacorStairs",
+      "~NacorPlanks@CUSTOM:NacorPlanks",
+      "~NacorLog@CUSTOM:NacorLog",
+      "~NacorWood@CUSTOM:NacorWood",
+      "~FrozenGravite@CUSTOM:FrozenGravite",
+      "~SmoothGreenSandstone@CUSTOM:SmoothGreenSandstone",
+      "~GreenSandstone@CUSTOM:GreenSandstone",
+      "~GreenSand@CUSTOM:GreenSand",
+      "~Brain@CUSTOM:Brain",
+      "~BlaziteBlock@CUSTOM:BlaziteBlock",
+      "~BlaziteOre@CUSTOM:BlaziteOre",
+      "~YellowGrassBlock@CUSTOM:YellowGrassBlock",
+      "~YellowDirt@CUSTOM:YellowDirt",
+      "~AndorPressurePlate@CUSTOM:AndorPressurePlate",
+      "~AndorFenceGate@CUSTOM:AndorFenceGate",
+      "~AndorFence@CUSTOM:AndorFence",
+      "~AndorSlab@CUSTOM:AndorSlab",
+      "~AndorStairs@CUSTOM:AndorStairs",
+      "~AndorPlanks@CUSTOM:AndorPlanks",
+      "~AndorLog@CUSTOM:AndorLog",
+      "~AndorWood@CUSTOM:AndorWood",
+      "~GyruleOre@CUSTOM:GyruleOre",
+      "~BlockOfSparkles@CUSTOM:BlockOfSparkles",
+      "~Hevore@CUSTOM:Hevore",
+      "~CapsuledRedstoneBlock@CUSTOM:CapsuledRedstoneBlock",
+      "~Capsule@CUSTOM:Capsule",
+      "~Moldeler@CUSTOM:Moldeler",
+      "~ForgiumOre@CUSTOM:ForgiumOre",
+      "~Semite@CUSTOM:Semite",
+      "~Gravite@CUSTOM:Gravite",
+      "~UrainiumChunk@CUSTOM:UrainiumChunk",
+      "~WasteLeaves@CUSTOM:WasteLeaves",
+      "~WasteLog@CUSTOM:WasteLog",
+      "~WasteStone@CUSTOM:WasteStone",
+      "~WasteBlock@CUSTOM:WasteBlock"
+    ],
     "BLOCKS:minecraft:mineable/pickaxe": [
       "~MuddyDarkstone@CUSTOM:MuddyDarkstone",
       "~Darkstone@CUSTOM:Darkstone",
@@ -14142,25 +14331,6 @@
     ],
     "ENCHANTMENTS:minecraft:treasure": [
       "~Dirt@CUSTOM:Dirt"
-    ],
-    "BLOCKS:minecraft:overworld_carver_replaceables": [
-      "~FarEnds@CUSTOM:MuddyDarkstone",
-      "~FarEnds@CUSTOM:VoidBlock",
-      "~FarEnds@CUSTOM:Darkstone",
-      "~Skip@Blocks.BEDROCK",
-      "~Skip@CUSTOM:BreakableBedrock",
-      "~Oracle@CUSTOM:YellowDirt",
-      "~Oracle@CUSTOM:SouldustGravite",
-      "~Oracle@CUSTOM:WasteStone",
-      "~Oracle@CUSTOM:GreenSandstone",
-      "~Oracle@CUSTOM:GreenSand",
-      "~Oracle@CUSTOM:WasteBlock",
-      "~Oracle@CUSTOM:Hevore",
-      "~Oracle@CUSTOM:YellowGrassBlock",
-      "~Oracle@CUSTOM:SouldustPlanks",
-      "~Oracle@CUSTOM:Gravite",
-      "~Oracle@CUSTOM:Semite",
-      "~Oracle@CUSTOM:FrozenGravite"
     ],
     "ITEMS:minecraft:axes": [
       "~NeziumAxe@CUSTOM:NeziumAxe",
@@ -14320,6 +14490,20 @@
       "~NacorButton@CUSTOM:NacorButton",
       "~AndorButton@CUSTOM:AndorButton"
     ],
+    "BLOCKS:minecraft:washed_away_by_fluids": [
+      "~ChorusButton@CUSTOM:ChorusButton",
+      "~Tallmoss@CUSTOM:Tallmoss",
+      "~GirtreeButton@CUSTOM:GirtreeButton",
+      "~Eyeflower@CUSTOM:Eyeflower",
+      "~DualWeed@CUSTOM:DualWeed",
+      "~SouldustButton@CUSTOM:SouldustButton",
+      "~Cuteplant@CUSTOM:Cuteplant",
+      "~ReboundedFire@CUSTOM:ReboundedFire",
+      "~DarkFlower@CUSTOM:DarkFlower",
+      "~IceyGrass@CUSTOM:IceyGrass",
+      "~NacorButton@CUSTOM:NacorButton",
+      "~AndorButton@CUSTOM:AndorButton"
+    ],
     "ITEMS:minecraft:shovels": [
       "~NeziumShovel@CUSTOM:NeziumShovel",
       "~WopperShovel@CUSTOM:WopperShovel",
@@ -14443,8 +14627,8 @@
       "~Graystone@CUSTOM:Graystone"
     ],
     "BIOMES:minecraft:has_structure/stronghold": [
-      "~Halflands@CUSTOM:Halflands",
       "~TheDark@CUSTOM:TheDark",
+      "~Halflands@CUSTOM:Halflands",
       "~DarkenedSands@CUSTOM:DarkenedSands"
     ],
     "BIOMES:minecraft:has_structure/desert_pyramid": [
@@ -14471,10 +14655,6 @@
     "ITEMS:minecraft:piglin_loved": [
       "~NeziumIngot@CUSTOM:NeziumIngot",
       "~RawNezium@CUSTOM:RawNezium"
-    ],
-    "BIOMES:mod:is_far_ends": [
-      "CUSTOM:TheDark",
-      "CUSTOM:VoidWorld"
     ],
     "BIOMES:minecraft:has_structure/village_plains": [
       "~Halflands@CUSTOM:Halflands"
@@ -15656,8 +15836,6 @@
       "entity.worldstudios_world.chorus_chest_boat": "Chorus Boat with Chest",
       "item.worldstudios_world.chorus_staff": "Chorus Staff",
       "enchantment.worldstudios_world.big_shot": "Big Shot",
-      "item.worldstudios_world.voidtree_log": "Voidtree Log",
-      "biome.worldstudios_world.void_world": "Void World",
       "item.worldstudios_world.slinker_spawn_egg": "Slinker Spawn Egg",
       "entity.worldstudios_world.slinker": "Slinker",
       "entity.worldstudios_world.corpse": "Corpse",
@@ -15667,18 +15845,35 @@
       "gamerule.worldstudios_world.spawn_corpses.description": "Corpeses will spawn after player death.",
       "gamerule.worldstudios_world.spawn_corpses": "Spawn corpses",
       "item.worldstudios_world.muddy_darkstone": "Muddy Darkstone",
-      "biome.worldstudios_world.the_lounges": "The Lounges"
+      "biome.worldstudios_world.the_lounges": "The Lounges",
+      "item.worldstudios_world.voidtree_log": "Voidtree Log",
+      "biome.worldstudios_world.void_world": "Void World"
     }
   },
   "metadata": {
     "files": [
-      "src/main/resources/assets/minecraft/atlases/armor_trims.json",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModAttributes.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModGameRules.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModPotions.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModMobEffects.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModParticleTypes.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModParticles.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModFluids.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModFluidTypes.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModWoodTypes.java",
       "src/main/java/net/mcreator/worldstudiosworld/mixin/BiomeSourcePresetMixin.java",
-      "src/main/java/net/mcreator/worldstudiosworld/mixin/LevelStorageSourceMixin.java",
       "src/main/java/net/mcreator/worldstudiosworld/mixin/NoiseGeneratorSettingsMixin.java",
       "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModBiomes.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModWoodTypes.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModVillagerProfessions.java",
+      "src/main/resources/data/neoforge/data_maps/entity_type/monster_room_mobs.json",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModCompostables.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModFuels.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModMenus.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModScreens.java",
+      "src/main/java/net/mcreator/worldstudiosworld/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModAttributes.java",
+      "src/main/java/net/mcreator/worldstudiosworld/world/features/StructureFeature.java",
+      "src/main/java/net/mcreator/worldstudiosworld/mixin/ChorusFlowerBlockMixin.java",
+      "src/main/java/net/mcreator/worldstudiosworld/mixin/ChorusPlantBlockMixin.java",
       "src/main/java/net/mcreator/worldstudiosworld/endbiomes/TheEndBiomes.java",
       "src/main/java/net/mcreator/worldstudiosworld/mixin/BiomeSourceMixin.java",
       "src/main/java/net/mcreator/worldstudiosworld/endbiomes/SamplerHooks.java",
@@ -15687,45 +15882,29 @@
       "src/main/java/net/mcreator/worldstudiosworld/endbiomes/WeightedPicker.java",
       "src/main/java/net/mcreator/worldstudiosworld/mixin/ClimateSamplerMixin.java",
       "src/main/java/net/mcreator/worldstudiosworld/mixin/TheEndBiomeSourceMixin.java",
-      "src/main/java/net/mcreator/worldstudiosworld/mixin/ChunkNoiseSamplerMixin.java",
+      "src/main/java/net/mcreator/worldstudiosworld/endbiomes/EndBiomesInterop.java",
       "src/main/java/net/mcreator/worldstudiosworld/mixin/NoiseGeneratorSettingsAccess.java",
       "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModSurfaceRules.java",
       "src/main/java/net/mcreator/worldstudiosworld/endbiomes/TheEndBiomeData.java",
-      "src/main/java/net/mcreator/worldstudiosworld/mixin/ChorusFlowerBlockMixin.java",
-      "src/main/java/net/mcreator/worldstudiosworld/mixin/ChorusPlantBlockMixin.java",
-      "src/main/java/net/mcreator/worldstudiosworld/world/features/StructureFeature.java",
-      "src/main/java/net/mcreator/worldstudiosworld/world/features/configurations/StructureFeatureConfiguration.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModFluids.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModFluidTypes.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModMenus.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModScreens.java",
-      "src/main/java/net/mcreator/worldstudiosworld/network/MenuStateUpdateMessage.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModGameRules.java",
-      "src/main/resources/data/neoforge/data_maps/item/compostables.json",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModFuels.java",
-      "src/main/resources/data/neoforge/data_maps/entity_type/monster_room_mobs.json",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModParticleTypes.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModParticles.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModMobEffects.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModPotions.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModVillagerProfessions.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModBlocks.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModBlockEntities.java",
       "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModItems.java",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModBlocks.java",
       "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModEntities.java",
       "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModEntityRenderers.java",
+      "src/main/resources/data/neoforge/data_maps/block/flammable.json",
+      "src/main/resources/META-INF/enumextensions.json",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModDispenseBehaviors.java",
+      "src/main/resources/data/neoforge/data_maps/block/transformables.json",
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModBlockEntities.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/resources/worldstudios_world.mixins.json",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModSounds.java",
-      "src/main/resources/worldstudios_world.mixins.json",
       "src/main/java/net/mcreator/worldstudiosworld/WorldstudiosWorldMod.java",
       "src/main/resources/assets/worldstudios_world/sounds.json",
       "src/main/resources/pack.mcmeta",
-      "src/main/resources/META-INF/enumextensions.json",
       "src/main/java/net/mcreator/worldstudiosworld/network/WorldstudiosWorldModVariables.java",
       "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModModels.java",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModTabs.java",
-      "src/main/resources/META-INF/accesstransformer.cfg",
-      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModDispenseBehaviors.java"
+      "src/main/java/net/mcreator/worldstudiosworld/init/WorldstudiosWorldModTabs.java"
     ]
   },
   "foldersRoot": {
@@ -15735,7 +15914,7 @@
   "workspaceSettings": {
     "modid": "worldstudios_world",
     "modName": "WorldStudios World",
-    "version": "26.1.2.11.1",
+    "version": "1.0.0-alpha.1",
     "description": "Adds a bunch of random stuff to minecraft java like an ender helmet and a biome full of waste.",
     "author": "WorldStudios",
     "websiteURL": "https://its99studios.wordpress.com",
@@ -15746,9 +15925,9 @@
     "dependencies": [],
     "dependants": [],
     "mcreatorDependencies": [],
-    "currentGenerator": "neoforge-26.1.2",
+    "currentGenerator": "neoforge-26.3",
     "credits": "Created using mod maker MCreator - https://mcreator.net/about",
     "modElementsPackage": "net.mcreator.worldstudiosworld"
   },
-  "mcreatorVersion": 202600233518
+  "mcreatorVersion": 202600351715
 }
