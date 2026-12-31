@@ -13500,6 +13500,9 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/worldstudiosworld/block/GroundstoneBlock.java",
+          "src/main/resources/data/worldstudios_world/worldgen/feature/groundstone.json",
+          "src/main/resources/data/worldstudios_world/worldgen/placed_feature/groundstone.json",
+          "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/groundstone_biome_modifier.json",
           "src/main/resources/data/worldstudios_world/loot_table/blocks/groundstone.json",
           "src/main/resources/assets/worldstudios_world/models/block/groundstone.json",
           "src/main/resources/assets/worldstudios_world/blockstates/groundstone.json",

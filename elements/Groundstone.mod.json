@@ -123,15 +123,18 @@
     "isFluidTank": false,
     "fluidCapacity": 8000,
     "fluidRestrictions": [],
-    "generateFeature": false,
-    "restrictionBiomes": [],
-    "blocksToReplace": [
-      "TAG:stone_ore_replaceables"
+    "generateFeature": true,
+    "restrictionBiomes": [
+      "#mod:is_far_ends"
     ],
-    "generationShape": "UNIFORM",
+    "blocksToReplace": [
+      "CUSTOM:Darkstone",
+      "CUSTOM:MuddyDarkstone"
+    ],
+    "generationShape": "TRIANGLE",
     "frequencyPerChunks": 10,
     "frequencyOnChunk": 16,
-    "minGenerateHeight": 0,
-    "maxGenerateHeight": 64
+    "minGenerateHeight": 40,
+    "maxGenerateHeight": 90
   }
 }

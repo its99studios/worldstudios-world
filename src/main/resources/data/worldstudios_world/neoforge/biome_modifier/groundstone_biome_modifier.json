@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#worldstudios_world:is_far_ends",
+  "features": "worldstudios_world:groundstone",
+  "step": "underground_ores"
+}

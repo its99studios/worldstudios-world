@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:ore",
+  "size": 16,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "worldstudios_world:darkstone"
+      },
+      "state": "worldstudios_world:groundstone"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "worldstudios_world:muddy_darkstone"
+      },
+      "state": "worldstudios_world:groundstone"
+    }
+  ]
+}
