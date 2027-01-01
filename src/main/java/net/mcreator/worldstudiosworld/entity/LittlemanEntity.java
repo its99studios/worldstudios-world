@@ -2,6 +2,8 @@ package net.mcreator.worldstudiosworld.entity;
 
 import net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent;
 
+import net.minecraft.world.level.storage.ValueOutput;
+import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.monster.Monster;
@@ -14,18 +16,32 @@ import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.AnimationState;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.resources.Identifier;
+import net.minecraft.network.syncher.SynchedEntityData;
+import net.minecraft.network.syncher.EntityDataSerializers;
+import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.core.registries.BuiltInRegistries;
 
+import net.mcreator.worldstudiosworld.procedures.LittlemanCelebrateProcedure;
 import net.mcreator.worldstudiosworld.init.WorldstudiosWorldModEntities;
 
 public class LittlemanEntity extends Monster {
+	public static final EntityDataAccessor<Boolean> DATA_is_celebrating = SynchedEntityData.defineId(LittlemanEntity.class, EntityDataSerializers.BOOLEAN);
+	public final AnimationState animationState0 = new AnimationState();
+
 	public LittlemanEntity(EntityType<LittlemanEntity> type, Level world) {
 		super(type, world);
 		xpReward = 4;
 		setNoAi(false);
+	}
+
+	@Override
+	protected void defineSynchedData(SynchedEntityData.Builder builder) {
+		super.defineSynchedData(builder);
+		builder.define(DATA_is_celebrating, true);
 	}
 
 	@Override
@@ -58,6 +74,32 @@ public class LittlemanEntity extends Monster {
 	@Override
 	public SoundEvent getDeathSound() {
 		return BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("entity.enderman.death"));
+	}
+
+	@Override
+	public void addAdditionalSaveData(ValueOutput valueOutput) {
+		super.addAdditionalSaveData(valueOutput);
+		valueOutput.putBoolean("Datais_celebrating", this.entityData.get(DATA_is_celebrating));
+	}
+
+	@Override
+	public void readAdditionalSaveData(ValueInput valueInput) {
+		super.readAdditionalSaveData(valueInput);
+		this.entityData.set(DATA_is_celebrating, valueInput.getBooleanOr("Datais_celebrating", false));
+	}
+
+	@Override
+	public void tick() {
+		super.tick();
+		if (this.level().isClientSide()) {
+			this.animationState0.animateWhen(true, this.tickCount);
+		}
+	}
+
+	@Override
+	public void baseTick() {
+		super.baseTick();
+		LittlemanCelebrateProcedure.execute(this.level(), this);
 	}
 
 	public static void init(RegisterSpawnPlacementsEvent event) {

@@ -13534,6 +13534,35 @@
           "src/main/resources/data/worldstudios_world/advancement/the_last_end.json"
         ]
       }
+    },
+    {
+      "name": "LittlemanCelebrate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "littleman_celebrate",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/worldstudiosworld/procedures/LittlemanCelebrateProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "LittlemanPlaybackCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "littleman_playback_condition"
     }
   ],
   "variable_elements": [
