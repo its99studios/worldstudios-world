@@ -10,7 +10,7 @@ import net.minecraft.core.BlockPos;
 
 public class CapsuledRedstoneBlockBlock extends Block {
 	public CapsuledRedstoneBlockBlock(BlockBehaviour.Properties properties) {
-		super(properties.strength(3f, 10f).instrument(NoteBlockInstrument.BASEDRUM));
+		super(properties.strength(3f, 20f).instrument(NoteBlockInstrument.BASEDRUM));
 	}
 
 	@Override

@@ -14223,6 +14223,7 @@
       "~AcidFluid@CUSTOM:AcidFluid"
     ],
     "BLOCKS:minecraft:blocks_motion_no_leaves": [
+      "~CapsuledRedstoneBlock@CUSTOM:CapsuledRedstoneBlock",
       "~DarkenedPortalFrame@CUSTOM:DarkenedPortalFrame",
       "~Groundstone@CUSTOM:Groundstone",
       "~VoidtreeLog@CUSTOM:VoidtreeLog",
@@ -14319,7 +14320,6 @@
       "~GyruleOre@CUSTOM:GyruleOre",
       "~BlockOfSparkles@CUSTOM:BlockOfSparkles",
       "~Hevore@CUSTOM:Hevore",
-      "~CapsuledRedstoneBlock@CUSTOM:CapsuledRedstoneBlock",
       "~Capsule@CUSTOM:Capsule",
       "~Moldeler@CUSTOM:Moldeler",
       "~ForgiumOre@CUSTOM:ForgiumOre",
@@ -14332,6 +14332,7 @@
       "~WasteBlock@CUSTOM:WasteBlock"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CapsuledRedstoneBlock@CUSTOM:CapsuledRedstoneBlock",
       "~Groundstone@CUSTOM:Groundstone",
       "~MuddyDarkstone@CUSTOM:MuddyDarkstone",
       "~Darkstone@CUSTOM:Darkstone",
@@ -14355,7 +14356,6 @@
       "~BlaziteOre@CUSTOM:BlaziteOre",
       "~GyruleOre@CUSTOM:GyruleOre",
       "~Hevore@CUSTOM:Hevore",
-      "~CapsuledRedstoneBlock@CUSTOM:CapsuledRedstoneBlock",
       "~Moldeler@CUSTOM:Moldeler",
       "~ForgiumOre@CUSTOM:ForgiumOre",
       "~Semite@CUSTOM:Semite",
