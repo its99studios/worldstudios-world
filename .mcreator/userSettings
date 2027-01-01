@@ -19,8 +19,9 @@
     "dockSizes": {}
   },
   "bottomDockState": {
+    "expandedDock": "console",
     "dockSizes": {
-      "console": 210,
+      "console": 225,
       "code_viewer": 300,
       "debugger": 300
     }
