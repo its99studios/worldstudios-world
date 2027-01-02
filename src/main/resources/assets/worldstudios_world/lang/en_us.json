@@ -1187,5 +1187,7 @@
   "advancements.the_last_end.descr": "Visit all biomes of the Far Ends.",
   "advancements.the_last_end.title": "The Last End",
   "item.worldstudios_world.errnotablock": "ERRNOTABLOCK",
-  "biome.worldstudios_world.very_end": "Very End"
+  "biome.worldstudios_world.very_end": "Very End",
+  "entity.worldstudios_world.spiderwalker": "Spiderwalker",
+  "item.worldstudios_world.spiderwalker_spawn_egg": "Spiderwalker Spawn Egg"
 }
