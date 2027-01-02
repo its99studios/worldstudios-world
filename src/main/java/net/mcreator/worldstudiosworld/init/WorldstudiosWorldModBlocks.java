@@ -157,6 +157,7 @@ public class WorldstudiosWorldModBlocks {
 	public static final DeferredBlock<Block> MUDDY_DARKSTONE;
 	public static final DeferredBlock<Block> VOIDTREE_LOG;
 	public static final DeferredBlock<Block> GROUNDSTONE;
+	public static final DeferredBlock<Block> ERRNOTABLOCK;
 	static {
 		ACID_FLUID = register("acid_fluid", AcidFluidBlock::new);
 		WASTE_BLOCK = register("waste_block", WasteBlockBlock::new);
@@ -294,6 +295,7 @@ public class WorldstudiosWorldModBlocks {
 		MUDDY_DARKSTONE = register("muddy_darkstone", MuddyDarkstoneBlock::new);
 		VOIDTREE_LOG = register("voidtree_log", VoidtreeLogBlock::new);
 		GROUNDSTONE = register("groundstone", GroundstoneBlock::new);
+		ERRNOTABLOCK = register("errnotablock", ERRNOTABLOCKBlock::new);
 	}
 
 	// Start of user code block custom blocks

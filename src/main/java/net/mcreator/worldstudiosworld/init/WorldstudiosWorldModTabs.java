@@ -471,6 +471,10 @@ public class WorldstudiosWorldModTabs {
 		} else if (tabData.getTabKey() == CreativeModeTabs.COLORED_BLOCKS) {
 			tabData.accept(WorldstudiosWorldModBlocks.CHEAP_POINT.get().asItem());
 			tabData.accept(WorldstudiosWorldModBlocks.VOID_BLOCK.get().asItem());
+		} else if (tabData.getTabKey() == CreativeModeTabs.OP_BLOCKS) {
+			if (tabData.hasPermissions()) {
+				tabData.accept(WorldstudiosWorldModBlocks.ERRNOTABLOCK.get().asItem());
+			}
 		}
 	}
 }

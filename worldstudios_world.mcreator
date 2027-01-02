@@ -13575,6 +13575,35 @@
           "src/main/java/net/mcreator/worldstudiosworld/procedures/LittlemanPlaybackConditionProcedure.java"
         ]
       }
+    },
+    {
+      "name": "ERRNOTABLOCK",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "errnotablock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/worldstudios_world/items/errnotablock.json",
+          "src/main/resources/data/worldstudios_world/loot_table/blocks/errnotablock.json",
+          "src/main/resources/assets/worldstudios_world/models/item/errnotablock.json",
+          "src/main/resources/assets/worldstudios_world/blockstates/errnotablock.json",
+          "src/main/java/net/mcreator/worldstudiosworld/block/ERRNOTABLOCKBlock.java",
+          "src/main/resources/assets/worldstudios_world/models/block/errnotablock.json"
+        ]
+      }
+    },
+    {
+      "name": "VeryEnd",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "very_end",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/worldstudios_world/worldgen/biome/very_end.json"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -14264,6 +14293,7 @@
       "~AcidFluid@CUSTOM:AcidFluid"
     ],
     "BLOCKS:minecraft:blocks_motion_no_leaves": [
+      "~ERRNOTABLOCK@CUSTOM:ERRNOTABLOCK",
       "~CapsuledRedstoneBlock@CUSTOM:CapsuledRedstoneBlock",
       "~DarkenedPortalFrame@CUSTOM:DarkenedPortalFrame",
       "~Groundstone@CUSTOM:Groundstone",
@@ -15940,7 +15970,9 @@
       "advancements.not_the_end.descr": "Reach the Far Ends.",
       "advancements.not_the_end.title": "Not The End",
       "advancements.the_last_end.descr": "Visit all biomes of the Far Ends.",
-      "advancements.the_last_end.title": "The Last End"
+      "advancements.the_last_end.title": "The Last End",
+      "item.worldstudios_world.errnotablock": "ERRNOTABLOCK",
+      "biome.worldstudios_world.very_end": "Very End"
     }
   },
   "metadata": {

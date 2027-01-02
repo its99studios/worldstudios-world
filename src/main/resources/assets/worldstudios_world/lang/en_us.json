@@ -1185,5 +1185,7 @@
   "advancements.not_the_end.descr": "Reach the Far Ends.",
   "advancements.not_the_end.title": "Not The End",
   "advancements.the_last_end.descr": "Visit all biomes of the Far Ends.",
-  "advancements.the_last_end.title": "The Last End"
+  "advancements.the_last_end.title": "The Last End",
+  "item.worldstudios_world.errnotablock": "ERRNOTABLOCK",
+  "biome.worldstudios_world.very_end": "Very End"
 }

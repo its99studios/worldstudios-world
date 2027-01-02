@@ -5,7 +5,8 @@
     "biomesInDimension": [
       "CUSTOM:TheDark",
       "CUSTOM:VoidWorld",
-      "CUSTOM:TheLounges"
+      "CUSTOM:TheLounges",
+      "CUSTOM:VeryEnd"
     ],
     "biomesInDimensionCaves": [],
     "worldGenType": "Nether like gen",
