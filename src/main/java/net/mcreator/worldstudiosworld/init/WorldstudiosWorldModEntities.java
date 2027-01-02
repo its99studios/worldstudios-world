@@ -149,6 +149,10 @@ public class WorldstudiosWorldModEntities {
 			EntityType.Builder.<LittlemanEntity>of(LittlemanEntity::new, MobCategory.AMBIENT).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.notInPeaceful().sized(0.75f, 1.625f));
+	public static final DeferredHolder<EntityType<?>, EntityType<SpiderwalkerEntity>> SPIDERWALKER = register("spiderwalker",
+			EntityType.Builder.<SpiderwalkerEntity>of(SpiderwalkerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+
+					.notInPeaceful().sized(3f, 3f));
 
 	// Start of user code block custom entities
 	// End of user code block custom entities
@@ -183,6 +187,7 @@ public class WorldstudiosWorldModEntities {
 		SlinkerEntity.init(event);
 		CorpseEntity.init(event);
 		LittlemanEntity.init(event);
+		SpiderwalkerEntity.init(event);
 	}
 
 	@SubscribeEvent
@@ -212,5 +217,6 @@ public class WorldstudiosWorldModEntities {
 		event.put(SLINKER.get(), SlinkerEntity.createAttributes().build());
 		event.put(CORPSE.get(), CorpseEntity.createAttributes().build());
 		event.put(LITTLEMAN.get(), LittlemanEntity.createAttributes().build());
+		event.put(SPIDERWALKER.get(), SpiderwalkerEntity.createAttributes().build());
 	}
 }

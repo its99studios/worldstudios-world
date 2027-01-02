@@ -13585,6 +13585,22 @@
           "src/main/resources/data/worldstudios_world/worldgen/biome/very_end.json"
         ]
       }
+    },
+    {
+      "name": "Spiderwalker",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spiderwalker",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/worldstudios_world/neoforge/biome_modifier/spiderwalker_biome_modifier.json",
+          "src/main/java/net/mcreator/worldstudiosworld/client/renderer/SpiderwalkerRenderer.java",
+          "src/main/resources/assets/worldstudios_world/models/item/spiderwalker_spawn_egg.json",
+          "src/main/java/net/mcreator/worldstudiosworld/entity/SpiderwalkerEntity.java",
+          "src/main/resources/assets/worldstudios_world/items/spiderwalker_spawn_egg.json"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -15953,7 +15969,9 @@
       "advancements.the_last_end.descr": "Visit all biomes of the Far Ends.",
       "advancements.the_last_end.title": "The Last End",
       "item.worldstudios_world.errnotablock": "ERRNOTABLOCK",
-      "biome.worldstudios_world.very_end": "Very End"
+      "biome.worldstudios_world.very_end": "Very End",
+      "entity.worldstudios_world.spiderwalker": "Spiderwalker",
+      "item.worldstudios_world.spiderwalker_spawn_egg": "Spiderwalker Spawn Egg"
     }
   },
   "metadata": {

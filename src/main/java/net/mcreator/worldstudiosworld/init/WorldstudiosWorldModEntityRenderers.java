@@ -55,5 +55,6 @@ public class WorldstudiosWorldModEntityRenderers {
 		event.registerEntityRenderer(WorldstudiosWorldModEntities.CHORUS.get(), ThrownItemRenderer::new);
 		event.registerEntityRenderer(WorldstudiosWorldModEntities.CORPSE.get(), CorpseRenderer::new);
 		event.registerEntityRenderer(WorldstudiosWorldModEntities.LITTLEMAN.get(), LittlemanRenderer::new);
+		event.registerEntityRenderer(WorldstudiosWorldModEntities.SPIDERWALKER.get(), SpiderwalkerRenderer::new);
 	}
 }

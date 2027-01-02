@@ -41,6 +41,7 @@ public class WorldstudiosWorldModModels {
 		event.registerLayerDefinition(Modelbull.LAYER_LOCATION, Modelbull::createBodyLayer);
 		event.registerLayerDefinition(Modelthieve.LAYER_LOCATION, Modelthieve::createBodyLayer);
 		event.registerLayerDefinition(Modelcrawlping.LAYER_LOCATION, Modelcrawlping::createBodyLayer);
+		event.registerLayerDefinition(Modelspiderwalker.LAYER_LOCATION, Modelspiderwalker::createBodyLayer);
 		event.registerLayerDefinition(Modelicedragon.LAYER_LOCATION, Modelicedragon::createBodyLayer);
 		event.registerLayerDefinition(ModelJumper.LAYER_LOCATION, ModelJumper::createBodyLayer);
 		event.registerLayerDefinition(Modelwalkingchest.LAYER_LOCATION, Modelwalkingchest::createBodyLayer);

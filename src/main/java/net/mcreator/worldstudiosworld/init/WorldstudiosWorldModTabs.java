@@ -468,6 +468,7 @@ public class WorldstudiosWorldModTabs {
 			tabData.accept(WorldstudiosWorldModItems.SLINKER_SPAWN_EGG.get());
 			tabData.accept(WorldstudiosWorldModItems.CORPSE_SPAWN_EGG.get());
 			tabData.accept(WorldstudiosWorldModItems.LITTLEMAN_SPAWN_EGG.get());
+			tabData.accept(WorldstudiosWorldModItems.SPIDERWALKER_SPAWN_EGG.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.COLORED_BLOCKS) {
 			tabData.accept(WorldstudiosWorldModBlocks.CHEAP_POINT.get().asItem());
 			tabData.accept(WorldstudiosWorldModBlocks.VOID_BLOCK.get().asItem());

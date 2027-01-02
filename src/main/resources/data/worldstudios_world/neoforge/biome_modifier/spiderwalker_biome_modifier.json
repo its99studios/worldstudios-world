@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "worldstudios_world:the_lounges",
+  "spawners": {
+    "type": "worldstudios_world:spiderwalker",
+    "weight": 30,
+    "count": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 9
+    }
+  }
+}
