@@ -13558,25 +13558,6 @@
       }
     },
     {
-      "name": "LittlemanPlaybackCondition",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "littleman_playback_condition",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ],
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/worldstudiosworld/procedures/LittlemanPlaybackConditionProcedure.java"
-        ]
-      }
-    },
-    {
       "name": "ERRNOTABLOCK",
       "type": "block",
       "compiles": true,

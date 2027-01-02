@@ -26,6 +26,7 @@
       {
         "animation": "CUSTOM:littlemanAnimation.celebrate",
         "speed": 1.0,
+        "syncedDataCondition": "is_celebrating",
         "walking": false,
         "amplitude": 1.0
       }

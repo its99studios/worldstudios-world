@@ -92,7 +92,7 @@ public class LittlemanEntity extends Monster {
 	public void tick() {
 		super.tick();
 		if (this.level().isClientSide()) {
-			this.animationState0.animateWhen(true, this.tickCount);
+			this.animationState0.animateWhen(this.entityData.get(DATA_is_celebrating), this.tickCount);
 		}
 	}
 
