@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "id": "worldstudios_world:muddy_darkstone"
+      "id": "worldstudios_world:errnotablock"
     },
     "title": {
       "translate": "advancements.the_last_end.title"
@@ -52,6 +52,20 @@
           "predicate": {
             "minecraft:location": {
               "biomes": "worldstudios_world:void_world"
+            }
+          }
+        }
+      }
+    },
+    "the_last_end_3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "worldstudios_world:very_end"
             }
           }
         }

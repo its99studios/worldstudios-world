@@ -4,7 +4,7 @@
   "definition": {
     "achievementName": "The Last End",
     "achievementDescription": "Visit all biomes of the Far Ends.",
-    "achievementIcon": "CUSTOM:MuddyDarkstone",
+    "achievementIcon": "CUSTOM:ERRNOTABLOCK",
     "background": "Default",
     "disableDisplay": false,
     "showPopup": true,
@@ -15,6 +15,6 @@
     "rewardXP": 50,
     "achievementType": "challenge",
     "parent": "CUSTOM:NotTheEnd",
-    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"advancement_trigger\" deletable=\"false\" x=\"40\" y=\"80\"><next><block type=\"biome_entered\"><field name=\"biome\">CUSTOM:TheDark</field><next><block type=\"biome_entered\"><field name=\"biome\">CUSTOM:TheLounges</field><next><block type=\"biome_entered\"><field name=\"biome\">CUSTOM:VoidWorld</field></block></next></block></next></block><shadow type=\"custom_trigger\"></shadow></next></block></xml>"
+    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"advancement_trigger\" deletable=\"false\" x=\"40\" y=\"80\"><next><block type=\"biome_entered\"><field name=\"biome\">CUSTOM:TheDark</field><next><block type=\"biome_entered\"><field name=\"biome\">CUSTOM:TheLounges</field><next><block type=\"biome_entered\"><field name=\"biome\">CUSTOM:VoidWorld</field><next><block type=\"biome_entered\"><field name=\"biome\">CUSTOM:VeryEnd</field></block></next></block></next></block></next></block><shadow type=\"custom_trigger\"></shadow></next></block></xml>"
   }
 }
